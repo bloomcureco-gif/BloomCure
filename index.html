@@ -80,10 +80,10 @@
             content: '';
             position: absolute;
             inset: 0;
-            background: radial-gradient(ellipse at 50% 0%, transparent 55%, rgba(5,10,7,0.65) 100%),
-                        radial-gradient(ellipse at 0%  50%, rgba(5,10,7,0.4) 0%, transparent 60%),
-                        radial-gradient(ellipse at 100% 50%, rgba(5,10,7,0.4) 0%, transparent 60%),
-                        radial-gradient(ellipse at 50% 100%, rgba(5,10,7,0.55) 0%, transparent 55%);
+            background: radial-gradient(ellipse at 50% 0%, transparent 55%, rgba(5, 10, 7, 0.65) 100%),
+                radial-gradient(ellipse at 0% 50%, rgba(5, 10, 7, 0.4) 0%, transparent 60%),
+                radial-gradient(ellipse at 100% 50%, rgba(5, 10, 7, 0.4) 0%, transparent 60%),
+                radial-gradient(ellipse at 50% 100%, rgba(5, 10, 7, 0.55) 0%, transparent 55%);
             z-index: 5;
             pointer-events: none;
         }
@@ -135,7 +135,7 @@
             height: 820px;
             top: -20%;
             right: -10%;
-            background: radial-gradient(circle, rgba(100, 130, 65, 0.28) 0%, rgba(60,90,40,0.12) 50%, transparent 70%);
+            background: radial-gradient(circle, rgba(100, 130, 65, 0.28) 0%, rgba(60, 90, 40, 0.12) 50%, transparent 70%);
             animation: blobAppear 2.5s ease-out forwards, blobMorph1 26s 2.5s ease-in-out infinite alternate;
         }
 
@@ -145,7 +145,7 @@
             height: 680px;
             bottom: -15%;
             left: -8%;
-            background: radial-gradient(circle, rgba(197, 160, 40, 0.22) 0%, rgba(140,100,20,0.1) 55%, transparent 72%);
+            background: radial-gradient(circle, rgba(197, 160, 40, 0.22) 0%, rgba(140, 100, 20, 0.1) 55%, transparent 72%);
             animation: blobAppear 2s 0.5s ease-out forwards, blobMorph2 20s 2.5s ease-in-out infinite alternate;
         }
 
@@ -160,26 +160,63 @@
             animation: blobAppear 2s 1s ease-out forwards, blobMorph3 16s 3s ease-in-out infinite alternate;
         }
 
-        @keyframes blobAppear { to { opacity: 1; } }
+        @keyframes blobAppear {
+            to {
+                opacity: 1;
+            }
+        }
 
         @keyframes blobMorph1 {
-            0%   { transform: translate(0, 0) scale(1); }
-            33%  { transform: translate(-50px, 40px) scale(1.1); }
-            66%  { transform: translate(35px, -25px) scale(0.92); }
-            100% { transform: translate(-25px, 60px) scale(1.06); }
+            0% {
+                transform: translate(0, 0) scale(1);
+            }
+
+            33% {
+                transform: translate(-50px, 40px) scale(1.1);
+            }
+
+            66% {
+                transform: translate(35px, -25px) scale(0.92);
+            }
+
+            100% {
+                transform: translate(-25px, 60px) scale(1.06);
+            }
         }
 
         @keyframes blobMorph2 {
-            0%   { transform: translate(0, 0) scale(1); }
-            40%  { transform: translate(40px, -50px) scale(1.12); }
-            80%  { transform: translate(-25px, 25px) scale(0.90); }
-            100% { transform: translate(15px, -35px) scale(1.08); }
+            0% {
+                transform: translate(0, 0) scale(1);
+            }
+
+            40% {
+                transform: translate(40px, -50px) scale(1.12);
+            }
+
+            80% {
+                transform: translate(-25px, 25px) scale(0.90);
+            }
+
+            100% {
+                transform: translate(15px, -35px) scale(1.08);
+            }
         }
 
         @keyframes blobMorph3 {
-            0%   { transform: translate(0, 0) scale(1);    opacity: 0.14; }
-            50%  { transform: translate(-35px, -25px) scale(1.18); opacity: 0.20; }
-            100% { transform: translate(25px, 45px)  scale(0.85); opacity: 0.10; }
+            0% {
+                transform: translate(0, 0) scale(1);
+                opacity: 0.14;
+            }
+
+            50% {
+                transform: translate(-35px, -25px) scale(1.18);
+                opacity: 0.20;
+            }
+
+            100% {
+                transform: translate(25px, 45px) scale(0.85);
+                opacity: 0.10;
+            }
         }
 
         /* ───────────────────────────────────────────────────────────────────
@@ -219,8 +256,7 @@
                     rgba(3, 8, 5, 0.92) 0%,
                     rgba(3, 8, 5, 0.68) 38%,
                     rgba(3, 8, 5, 0.22) 65%,
-                    transparent 100%
-                ),
+                    transparent 100%),
                 /* Top darkness for nav breathing room */
                 linear-gradient(180deg, rgba(3, 8, 5, 0.55) 0%, transparent 28%),
                 /* Bottom fade merging into stats */
@@ -230,7 +266,9 @@
             z-index: 2;
         }
 
-        .ag-grain-overlay { display: none; }
+        .ag-grain-overlay {
+            display: none;
+        }
 
         /* Canvas particle layer (botanical specks) */
         .ag-canvas {
@@ -393,8 +431,15 @@
         }
 
         @keyframes dotPulse {
-            0%, 100% { box-shadow: 0 0 0 0   rgba(197, 160, 40, 0.8); }
-            50%       { box-shadow: 0 0 0 8px rgba(197, 160, 40, 0);   }
+
+            0%,
+            100% {
+                box-shadow: 0 0 0 0 rgba(197, 160, 40, 0.8);
+            }
+
+            50% {
+                box-shadow: 0 0 0 8px rgba(197, 160, 40, 0);
+            }
         }
 
         /* Headline — large editorial serif */
@@ -405,7 +450,7 @@
             margin: 0 0 1.2rem;
             line-height: 1.05;
             letter-spacing: -1px;
-            text-shadow: 0 4px 40px rgba(0,0,0,0.5);
+            text-shadow: 0 4px 40px rgba(0, 0, 0, 0.5);
         }
 
         /* Italic golden word */
@@ -421,15 +466,20 @@
         }
 
         @keyframes shimmerGold {
-            0%   { background-position: 0%   center; }
-            100% { background-position: 200% center; }
+            0% {
+                background-position: 0% center;
+            }
+
+            100% {
+                background-position: 200% center;
+            }
         }
 
         /* Decorative divider line that wipes in on slide activate */
         .ag-divider {
             height: 1px;
             width: 0;
-            background: linear-gradient(90deg, rgba(197, 160, 40, 0.9), rgba(197,160,40,0.3) 60%, transparent);
+            background: linear-gradient(90deg, rgba(197, 160, 40, 0.9), rgba(197, 160, 40, 0.3) 60%, transparent);
             margin-bottom: 2rem;
             transition: width 1.4s cubic-bezier(0.16, 1, 0.3, 1) 0.6s;
             position: relative;
@@ -446,7 +496,7 @@
             height: 5px;
             border-radius: 50%;
             background: #E8C85E;
-            box-shadow: 0 0 8px rgba(232,200,94,0.8);
+            box-shadow: 0 0 8px rgba(232, 200, 94, 0.8);
         }
 
         .ag-content-layer.active .ag-divider {
@@ -493,7 +543,7 @@
             border-radius: 60px;
             overflow: hidden;
             transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1),
-                        box-shadow 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+                box-shadow 0.4s cubic-bezier(0.16, 1, 0.3, 1);
             box-shadow: 0 6px 20px rgba(197, 160, 40, 0.28);
         }
 
@@ -501,9 +551,11 @@
         .ag-btn::before {
             content: '';
             position: absolute;
-            top: -50%; left: -80%;
-            width: 55%; height: 200%;
-            background: linear-gradient(to right, transparent, rgba(255,255,255,0.22), transparent);
+            top: -50%;
+            left: -80%;
+            width: 55%;
+            height: 200%;
+            background: linear-gradient(to right, transparent, rgba(255, 255, 255, 0.22), transparent);
             transform: skewX(-20deg);
             transition: left 0.65s ease;
             pointer-events: none;
@@ -515,9 +567,14 @@
             color: #0c1810;
         }
 
-        .ag-btn:hover::before { left: 140%; }
+        .ag-btn:hover::before {
+            left: 140%;
+        }
 
-        .ag-btn > * { position: relative; z-index: 1; }
+        .ag-btn>* {
+            position: relative;
+            z-index: 1;
+        }
 
         /* Arrow icon — no circle badge, just the icon */
         .ag-btn .btn-arrow {
@@ -530,7 +587,9 @@
             opacity: 0.85;
         }
 
-        .ag-btn:hover .btn-arrow { transform: translateX(5px); }
+        .ag-btn:hover .btn-arrow {
+            transform: translateX(5px);
+        }
 
         /* Ghost secondary */
         .ag-btn-secondary {
@@ -559,7 +618,7 @@
             color: #E8C85E;
             transform: translateY(-4px);
             box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3),
-                        0 0 20px rgba(197, 160, 40, 0.12);
+                0 0 20px rgba(197, 160, 40, 0.12);
         }
 
         /* ───────────────────────────────────────────────────────────────────
@@ -584,12 +643,17 @@
             cursor: pointer;
             z-index: 20;
             transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
-            box-shadow: 0 4px 20px rgba(0,0,0,0.3),
-                        inset 0 1px 0 rgba(255,255,255,0.06);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3),
+                inset 0 1px 0 rgba(255, 255, 255, 0.06);
         }
 
-        .ag-arrow-left  { left: 2%; }
-        .ag-arrow-right { right: 2%; }
+        .ag-arrow-left {
+            left: 2%;
+        }
+
+        .ag-arrow-right {
+            right: 2%;
+        }
 
         .ag-arrow:hover {
             background: rgba(197, 160, 40, 0.14);
@@ -597,7 +661,7 @@
             color: #E8C85E;
             transform: translateY(-50%) scale(1.12);
             box-shadow: 0 0 30px rgba(197, 160, 40, 0.25),
-                        inset 0 1px 0 rgba(255,255,255,0.06);
+                inset 0 1px 0 rgba(255, 255, 255, 0.06);
         }
 
         /* ───────────────────────────────────────────────────────────────────
@@ -606,7 +670,8 @@
         .ag-slide-counter {
             position: absolute;
             right: 4%;
-            bottom: 8rem; /* above the stats strip */
+            bottom: 8rem;
+            /* above the stats strip */
             z-index: 20;
             display: flex;
             flex-direction: column;
@@ -701,7 +766,7 @@
             bottom: 0;
             left: 0;
             height: 2px;
-            background: linear-gradient(90deg, rgba(197,160,40,0.9), #E8C85E);
+            background: linear-gradient(90deg, rgba(197, 160, 40, 0.9), #E8C85E);
             z-index: 21;
             width: 0%;
             transition: none;
@@ -745,20 +810,26 @@
         .ag-stat::before {
             content: '';
             position: absolute;
-            left: 0; bottom: 0;
-            width: 100%; height: 1px;
-            background: linear-gradient(90deg, transparent, rgba(197,160,40,0.5), transparent);
+            left: 0;
+            bottom: 0;
+            width: 100%;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, rgba(197, 160, 40, 0.5), transparent);
             transform: translateX(-100%);
             transition: transform 0.5s ease;
         }
 
-        .ag-stat:last-child  { border-right: none; }
+        .ag-stat:last-child {
+            border-right: none;
+        }
 
         .ag-stat:hover {
             background: rgba(197, 160, 40, 0.04);
         }
 
-        .ag-stat:hover::before { transform: translateX(0); }
+        .ag-stat:hover::before {
+            transform: translateX(0);
+        }
 
         .ag-stat__num {
             font-family: var(--ff-heading);
@@ -795,13 +866,29 @@
                 margin: 0 auto;
             }
 
-            .ag-actions    { justify-content: center; }
-            .ag-label      { justify-content: center; }
-            .ag-desc       { margin: 0 auto 2.5rem; }
-            .ag-divider    { margin: 0 auto 1.6rem; }
+            .ag-actions {
+                justify-content: center;
+            }
 
-            .ag-slide-counter { display: none; }
-            .ag-stats-strip   { display: none; }
+            .ag-label {
+                justify-content: center;
+            }
+
+            .ag-desc {
+                margin: 0 auto 2.5rem;
+            }
+
+            .ag-divider {
+                margin: 0 auto 1.6rem;
+            }
+
+            .ag-slide-counter {
+                display: none;
+            }
+
+            .ag-stats-strip {
+                display: none;
+            }
         }
 
         @media (max-width: 768px) {
@@ -844,7 +931,9 @@
                 justify-content: center;
             }
 
-            .ag-arrow { display: none; }
+            .ag-arrow {
+                display: none;
+            }
 
             /* Override cinematic for mobile — image needs to breathe */
             .ag-cinematic-layer {
@@ -852,8 +941,7 @@
                     linear-gradient(180deg,
                         rgba(3, 8, 5, 0.35) 0%,
                         rgba(3, 8, 5, 0.55) 40%,
-                        rgba(3, 8, 5, 0.95) 100%
-                    ) !important;
+                        rgba(3, 8, 5, 0.95) 100%) !important;
             }
 
             .ag-dots {
@@ -1568,8 +1656,548 @@
             }
         }
 
+        /* ═══════════════ PREMIUM PRODUCT SECTION ═══════════════ */
+        .prem-products-section {
+            position: relative;
+            padding: 7rem 0 6rem;
+            background: linear-gradient(160deg, #F7F5F0 0%, #EFECE4 40%, #F5F2EA 100%);
+            overflow: hidden;
+        }
+
+        .prem-products-section::before {
+            content: '';
+            position: absolute;
+            top: -120px;
+            right: -80px;
+            width: 500px;
+            height: 500px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(197, 160, 40, 0.07) 0%, transparent 70%);
+            pointer-events: none;
+        }
+
+        .prem-products-section::after {
+            content: '';
+            position: absolute;
+            bottom: -100px;
+            left: -60px;
+            width: 420px;
+            height: 420px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(123, 139, 79, 0.08) 0%, transparent 70%);
+            pointer-events: none;
+        }
+
+        .prem-section-head {
+            text-align: center;
+            margin-bottom: 4rem;
+            position: relative;
+        }
+
+        .prem-eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 0.62rem;
+            font-weight: 800;
+            letter-spacing: 5px;
+            text-transform: uppercase;
+            color: var(--clr-sage);
+            margin-bottom: 1.2rem;
+        }
+
+        .prem-eyebrow::before,
+        .prem-eyebrow::after {
+            content: '';
+            width: 32px;
+            height: 1.5px;
+            background: linear-gradient(90deg, transparent, var(--clr-gold));
+            display: inline-block;
+        }
+
+        .prem-eyebrow::after {
+            background: linear-gradient(90deg, var(--clr-gold), transparent);
+        }
+
+        .prem-section-title {
+            font-family: var(--ff-heading);
+            font-size: clamp(2.4rem, 4.5vw, 3.8rem);
+            color: var(--clr-dark-green);
+            line-height: 1.1;
+            font-weight: 400;
+            margin-bottom: 0.8rem;
+        }
+
+        .prem-section-title em {
+            font-style: italic;
+            font-weight: 300;
+            background: linear-gradient(120deg, #C5A028 0%, #E8CC6A 50%, #C5A028 100%);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            animation: bc-shimmer 4s linear infinite;
+        }
+
+        .prem-section-desc {
+            color: var(--clr-text-light);
+            font-size: 1rem;
+            max-width: 480px;
+            margin: 0 auto;
+            line-height: 1.75;
+        }
+
+        /* ── Luxury card ── */
+        .prem-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+        }
+
+        @media (max-width: 992px) {
+            .prem-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 600px) {
+            .prem-grid {
+                grid-template-columns: 1fr;
+                max-width: 420px;
+                margin: 0 auto;
+            }
+        }
+
+        .prem-card {
+            position: relative;
+            background: #fff;
+            border-radius: 22px;
+            overflow: hidden;
+            border: 1px solid rgba(26, 46, 32, 0.07);
+            box-shadow: 0 4px 24px rgba(0, 0, 0, 0.06), 0 1px 4px rgba(0, 0, 0, 0.04);
+            transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1),
+                box-shadow 0.5s ease,
+                border-color 0.5s ease;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .prem-card:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 24px 64px rgba(26, 46, 32, 0.13), 0 0 0 1px rgba(197, 160, 40, 0.18);
+            border-color: rgba(197, 160, 40, 0.3);
+        }
+
+        /* Gold top-line accent that slides in on hover */
+        .prem-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, var(--clr-sage), var(--clr-gold), var(--clr-sage));
+            background-size: 200% auto;
+            opacity: 0;
+            transition: opacity 0.4s ease;
+            z-index: 10;
+            animation: bc-shimmer 3s linear infinite;
+        }
+
+        .prem-card:hover::before {
+            opacity: 1;
+        }
+
+        /* Image zone */
+        .prem-card__img-wrap {
+            position: relative;
+            overflow: hidden;
+            background: var(--clr-beige);
+            width: 100%;
+            height: 260px;
+            flex-shrink: 0;
+            transition: background 0.4s ease;
+        }
+
+        .prem-card:hover .prem-card__img-wrap {
+            background: #EDE9E0;
+        }
+
+        .prem-card__img-wrap img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+            display: block;
+            transition: transform 0.7s cubic-bezier(0.165, 0.84, 0.44, 1);
+        }
+
+        .prem-card:hover .prem-card__img-wrap img {
+            transform: scale(1.07);
+        }
+
+        /* Hover quick-add overlay */
+        .prem-card__overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, transparent 40%, rgba(26, 46, 32, 0.82) 100%);
+            opacity: 0;
+            transition: opacity 0.4s ease;
+            display: flex;
+            align-items: flex-end;
+            justify-content: center;
+            padding-bottom: 1.4rem;
+        }
+
+        .prem-card:hover .prem-card__overlay {
+            opacity: 1;
+        }
+
+        .prem-card__quick-btn {
+            background: var(--clr-gold);
+            color: var(--clr-dark-green);
+            border: none;
+            padding: 0.65rem 1.8rem;
+            border-radius: 50px;
+            font-family: var(--ff-body);
+            font-size: 0.68rem;
+            font-weight: 800;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            cursor: pointer;
+            transform: translateY(10px);
+            transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1),
+                box-shadow 0.4s ease;
+            box-shadow: 0 6px 20px rgba(197, 160, 40, 0.4);
+        }
+
+        .prem-card:hover .prem-card__quick-btn {
+            transform: translateY(0);
+        }
+
+        .prem-card__quick-btn:hover {
+            box-shadow: 0 10px 32px rgba(197, 160, 40, 0.55);
+            background: #d4af30;
+        }
+
+        /* Badges */
+        .prem-card__badge {
+            position: absolute;
+            top: 14px;
+            left: 14px;
+            font-size: 0.58rem;
+            font-weight: 800;
+            letter-spacing: 1.8px;
+            text-transform: uppercase;
+            padding: 0.3rem 0.85rem;
+            border-radius: 50px;
+            z-index: 5;
+            color: #fff;
+        }
+
+        .prem-badge--gold {
+            background: linear-gradient(135deg, #C5A028, #a88820);
+            color: var(--clr-dark-green);
+            box-shadow: 0 3px 10px rgba(197, 160, 40, 0.35);
+        }
+
+        .prem-badge--green {
+            background: linear-gradient(135deg, #4a8c5c, #2d6b3f);
+        }
+
+        .prem-badge--purple {
+            background: linear-gradient(135deg, #8b6fa8, #6b4f8a);
+        }
+
+        .prem-card__new-tag {
+            position: absolute;
+            top: 14px;
+            right: 14px;
+            background: linear-gradient(135deg, #C5A028, #DDB832);
+            color: #fff;
+            font-size: 0.58rem;
+            font-weight: 800;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            padding: 0.3rem 0.85rem;
+            border-radius: 50px;
+            z-index: 5;
+            box-shadow: 0 4px 12px rgba(197, 160, 40, 0.35);
+            animation: new-badge-pulse 2s ease-in-out infinite;
+        }
+
+        /* Info panel */
+        .prem-card__info {
+            padding: 1.2rem 1.5rem 1.4rem;
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+            gap: 0.5rem;
+        }
+
+        .prem-card__type {
+            font-size: 0.58rem;
+            font-weight: 800;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--clr-gold);
+        }
+
+        .prem-card__name {
+            font-family: var(--ff-heading);
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: var(--clr-dark-green);
+            line-height: 1.2;
+            text-decoration: none;
+            transition: color 0.3s ease;
+            display: block;
+        }
+
+        .prem-card__name:hover {
+            color: var(--clr-sage);
+        }
+
+        .prem-card__desc {
+            font-size: 0.83rem;
+            color: var(--clr-text-light);
+            line-height: 1.6;
+            margin: 0;
+        }
+
+        /* Ingredient chips */
+        .prem-card__chips {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 5px;
+            margin-top: 0.2rem;
+        }
+
+        .prem-chip {
+            font-size: 0.58rem;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            color: var(--clr-sage);
+            background: rgba(123, 139, 79, 0.1);
+            border: 1px solid rgba(123, 139, 79, 0.2);
+            padding: 0.22rem 0.65rem;
+            border-radius: 50px;
+        }
+
+        /* Aroma pill */
+        .prem-card__aroma {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            font-size: 0.62rem;
+            font-style: italic;
+            color: var(--clr-text-muted);
+        }
+
+        .prem-card__aroma i {
+            color: var(--clr-sage);
+            font-size: 0.65rem;
+        }
+
+        /* Price + rating row */
+        .prem-card__price-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-top: auto;
+            padding-top: 0.7rem;
+            border-top: 1px dashed rgba(26, 46, 32, 0.09);
+        }
+
+        .prem-card__price {
+            font-family: var(--ff-heading);
+            font-size: 1.55rem;
+            font-weight: 700;
+            background: linear-gradient(120deg, #C5A028, #E8CC6A 50%, #C5A028);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            animation: bc-shimmer 5s linear infinite;
+            line-height: 1;
+        }
+
+        .prem-card__rating {
+            display: flex;
+            align-items: center;
+            gap: 2px;
+        }
+
+        .prem-card__rating i {
+            font-size: 0.7rem;
+            color: #C5A028;
+        }
+
+        .prem-card__rating span {
+            font-size: 0.72rem;
+            font-weight: 700;
+            color: var(--clr-dark-green);
+            margin-left: 4px;
+        }
+
+        .prem-card__rating small {
+            font-size: 0.6rem;
+            color: var(--clr-text-muted);
+            font-weight: 400;
+        }
+
+        /* Action buttons */
+        .prem-card__actions {
+            display: flex;
+            gap: 0.5rem;
+            margin-top: 0.9rem;
+        }
+
+        .prem-btn-cart {
+            flex: 1;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 7px;
+            padding: 0.72rem 1rem;
+            background: var(--clr-dark-green);
+            color: var(--clr-cream);
+            border: none;
+            border-radius: 50px;
+            font-family: var(--ff-body);
+            font-size: 0.67rem;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: background 0.3s ease, transform 0.3s var(--ease-out), box-shadow 0.3s ease;
+            box-shadow: 0 4px 14px rgba(26, 46, 32, 0.2);
+        }
+
+        .prem-btn-cart:hover {
+            background: var(--clr-mid-green);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(26, 46, 32, 0.3);
+        }
+
+        .prem-btn-cart:active {
+            transform: scale(0.96);
+        }
+
+        .prem-btn-wa {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            padding: 0.72rem 1.1rem;
+            background: #25d366;
+            color: #fff;
+            border: none;
+            border-radius: 50px;
+            font-family: var(--ff-body);
+            font-size: 0.67rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: background 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: 0 4px 14px rgba(37, 211, 102, 0.25);
+        }
+
+        .prem-btn-wa:hover {
+            background: #1ebe5d;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 22px rgba(37, 211, 102, 0.38);
+        }
+
+        .prem-btn-wa:active {
+            transform: scale(0.96);
+        }
+
+        .prem-btn-share {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: transparent;
+            border: 1.5px solid rgba(197, 160, 40, 0.35);
+            color: var(--clr-gold);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            font-size: 0.8rem;
+            transition: all 0.3s ease;
+            flex-shrink: 0;
+        }
+
+        .prem-btn-share:hover {
+            background: rgba(197, 160, 40, 0.1);
+            border-color: var(--clr-gold);
+            transform: scale(1.1);
+        }
+
+        /* Limited stock strip */
+        .prem-card__scarcity {
+            text-align: center;
+            font-size: 0.6rem;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            color: var(--clr-dark-green);
+            background: linear-gradient(90deg, rgba(123, 139, 79, 0.08), rgba(197, 160, 40, 0.08), rgba(123, 139, 79, 0.08));
+            border-top: 1px dashed rgba(26, 46, 32, 0.09);
+            padding: 0.5rem 0;
+            margin-top: 0.8rem;
+        }
+
+        .prem-card__scarcity i {
+            color: var(--clr-gold);
+            margin-right: 4px;
+        }
+
+        /* View All CTA */
+        .prem-cta-wrap {
+            text-align: center;
+            margin-top: 3.5rem;
+        }
+
+        .prem-view-all {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 1rem 3rem;
+            background: var(--clr-dark-green);
+            color: var(--clr-gold);
+            border: 1.5px solid rgba(197, 160, 40, 0.25);
+            border-radius: 50px;
+            font-family: var(--ff-body);
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 2.5px;
+            text-transform: uppercase;
+            text-decoration: none;
+            transition: all 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+            box-shadow: 0 8px 28px rgba(26, 46, 32, 0.22);
+        }
+
+        .prem-view-all:hover {
+            background: var(--clr-gold);
+            color: var(--clr-dark-green);
+            border-color: transparent;
+            transform: translateY(-4px);
+            box-shadow: 0 16px 40px rgba(197, 160, 40, 0.32);
+        }
+
+        .prem-view-all i {
+            transition: transform 0.3s ease;
+        }
+
+        .prem-view-all:hover i {
+            transform: translateX(5px);
+        }
+
         /* ═══════════════ SPOTLIGHT STYLES ═══════════════
-           Migrated to css/antigravity-carousel.css
+           Migrated to css/bloomeore-carousel.css
            ═══════════════════════════════════════════════ */
 
         /* Ã¢•ÂÃ¢•ÂÃ¢•ÂÃ¢•ÂÃ¢•ÂÃ¢•ÂÃ¢•ÂÃ¢•ÂÃ¢•ÂÃ¢•ÂÃ¢•ÂÃ¢•ÂÃ¢•ÂÃ¢•ÂÃ¢•Â PREMIUM NAVIGATION Ã¢•ÂÃ¢•ÂÃ¢•ÂÃ¢•ÂÃ¢•ÂÃ¢•ÂÃ¢•ÂÃ¢•ÂÃ¢•ÂÃ¢•ÂÃ¢•ÂÃ¢•ÂÃ¢•ÂÃ¢•ÂÃ¢•Â */
@@ -2977,42 +3605,92 @@
                 gap: 0;
             }
         }
+
         /* ══════════════════════════════════════════════════════════════════════
            PREMIUM SHARE UI — Salesperson Modal 
            ══════════════════════════════════════════════════════════════════════ */
-        
+
         /* ══════════════════════════════════════════════════════════════════
            PREMIUM SHARE MODAL — Maison-Grade v2
         ══════════════════════════════════════════════════════════════════ */
 
         /* ─── Keyframes ─── */
         @keyframes shareBackdropIn {
-            from { opacity: 0; }
-            to   { opacity: 1; }
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
         }
+
         @keyframes sharePanelIn {
-            from { opacity: 0; transform: translate(-50%, -48%) scale(0.92); }
-            to   { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+            from {
+                opacity: 0;
+                transform: translate(-50%, -48%) scale(0.92);
+            }
+
+            to {
+                opacity: 1;
+                transform: translate(-50%, -50%) scale(1);
+            }
         }
+
         @keyframes shareIconPulse {
-            0%, 100% { box-shadow: 0 0 0 0 rgba(201,168,76,0.5), 0 8px 32px rgba(201,168,76,0.2); }
-            50%       { box-shadow: 0 0 0 10px rgba(201,168,76,0), 0 8px 32px rgba(201,168,76,0.3); }
+
+            0%,
+            100% {
+                box-shadow: 0 0 0 0 rgba(201, 168, 76, 0.5), 0 8px 32px rgba(201, 168, 76, 0.2);
+            }
+
+            50% {
+                box-shadow: 0 0 0 10px rgba(201, 168, 76, 0), 0 8px 32px rgba(201, 168, 76, 0.3);
+            }
         }
+
         @keyframes shareGoldSweep {
-            0%   { background-position: -200% 0; }
-            100% { background-position: 200% 0; }
+            0% {
+                background-position: -200% 0;
+            }
+
+            100% {
+                background-position: 200% 0;
+            }
         }
+
         @keyframes shareBorderRotate {
-            from { transform: rotate(0deg); }
-            to   { transform: rotate(360deg); }
+            from {
+                transform: rotate(0deg);
+            }
+
+            to {
+                transform: rotate(360deg);
+            }
         }
+
         @keyframes shareTagFloat {
-            0%, 100% { transform: translateY(0); }
-            50%       { transform: translateY(-4px); }
+
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-4px);
+            }
         }
+
         @keyframes shareMsgReveal {
-            from { opacity: 0; transform: translateY(8px); }
-            to   { opacity: 1; transform: translateY(0); }
+            from {
+                opacity: 0;
+                transform: translateY(8px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
         }
 
         /* ─── Backdrop ─── */
@@ -3020,8 +3698,8 @@
             position: fixed;
             inset: 0;
             background:
-                radial-gradient(ellipse at 30% 40%, rgba(80,110,60,0.08) 0%, transparent 55%),
-                radial-gradient(ellipse at 75% 60%, rgba(197,160,40,0.07) 0%, transparent 55%),
+                radial-gradient(ellipse at 30% 40%, rgba(80, 110, 60, 0.08) 0%, transparent 55%),
+                radial-gradient(ellipse at 75% 60%, rgba(197, 160, 40, 0.07) 0%, transparent 55%),
                 rgba(3, 5, 4, 0.92);
             backdrop-filter: blur(14px) saturate(1.2);
             -webkit-backdrop-filter: blur(14px) saturate(1.2);
@@ -3043,6 +3721,7 @@
             z-index: 99997;
             pointer-events: none;
         }
+
         #bc-share-modal.bc-share-active {
             pointer-events: auto;
         }
@@ -3050,7 +3729,8 @@
         /* ─── Main panel ─── */
         .bc-share-panel {
             position: fixed;
-            top: 50%; left: 50%;
+            top: 50%;
+            left: 50%;
             transform: translate(-50%, -48%) scale(0.92);
             width: min(90vw, 460px);
             background:
@@ -3066,13 +3746,13 @@
             overflow: hidden;
             /* Layered luxury shadow */
             box-shadow:
-                0 0 0 1px rgba(201,168,76,0.18),
-                0 2px 0 rgba(255,255,255,0.04) inset,
-                0 60px 120px rgba(0,0,0,0.9),
-                0 20px 50px rgba(0,0,0,0.6),
-                0 0 60px rgba(201,168,76,0.06);
+                0 0 0 1px rgba(201, 168, 76, 0.18),
+                0 2px 0 rgba(255, 255, 255, 0.04) inset,
+                0 60px 120px rgba(0, 0, 0, 0.9),
+                0 20px 50px rgba(0, 0, 0, 0.6),
+                0 0 60px rgba(201, 168, 76, 0.06);
             transition: opacity 0.45s cubic-bezier(0.16, 1, 0.3, 1),
-                        transform 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+                transform 0.45s cubic-bezier(0.16, 1, 0.3, 1);
         }
 
         .bc-share-active .bc-share-panel {
@@ -3088,15 +3768,13 @@
             position: absolute;
             inset: -1px;
             border-radius: 29px;
-            background: conic-gradient(
-                from 0deg,
-                transparent 0%,
-                rgba(201,168,76,0.6) 15%,
-                rgba(232,200,94,0.9) 25%,
-                rgba(201,168,76,0.6) 35%,
-                transparent 50%,
-                transparent 100%
-            );
+            background: conic-gradient(from 0deg,
+                    transparent 0%,
+                    rgba(201, 168, 76, 0.6) 15%,
+                    rgba(232, 200, 94, 0.9) 25%,
+                    rgba(201, 168, 76, 0.6) 35%,
+                    transparent 50%,
+                    transparent 100%);
             animation: shareBorderRotate 4s linear infinite;
             z-index: -1;
             pointer-events: none;
@@ -3109,9 +3787,9 @@
             inset: 1px;
             border-radius: 27px;
             background: linear-gradient(160deg,
-                rgba(20, 28, 22, 0.97) 0%,
-                rgba(12, 17, 13, 0.99) 60%,
-                rgba(8, 10, 8, 1) 100%);
+                    rgba(20, 28, 22, 0.97) 0%,
+                    rgba(12, 17, 13, 0.99) 60%,
+                    rgba(8, 10, 8, 1) 100%);
             z-index: -1;
             pointer-events: none;
         }
@@ -3122,9 +3800,9 @@
             padding: 2.2rem 2rem 1.8rem;
             text-align: center;
             background: linear-gradient(180deg,
-                rgba(201,168,76,0.08) 0%,
-                transparent 100%);
-            border-bottom: 1px solid rgba(201,168,76,0.08);
+                    rgba(201, 168, 76, 0.08) 0%,
+                    transparent 100%);
+            border-bottom: 1px solid rgba(201, 168, 76, 0.08);
             overflow: hidden;
         }
 
@@ -3132,25 +3810,30 @@
         .bc-share-hero::before {
             content: '';
             position: absolute;
-            top: -40%; left: 50%;
+            top: -40%;
+            left: 50%;
             transform: translateX(-50%);
-            width: 280px; height: 200px;
+            width: 280px;
+            height: 200px;
             background: radial-gradient(ellipse at top,
-                rgba(201,168,76,0.20) 0%, transparent 70%);
+                    rgba(201, 168, 76, 0.20) 0%, transparent 70%);
             pointer-events: none;
         }
 
         /* ─── Close button ─── */
         .bc-share-close {
             position: absolute;
-            top: 1.1rem; right: 1.1rem;
-            width: 34px; height: 34px;
+            top: 1.1rem;
+            right: 1.1rem;
+            width: 34px;
+            height: 34px;
             border-radius: 50%;
-            background: rgba(255,255,255,0.03);
-            border: 1px solid rgba(255,255,255,0.07);
-            color: rgba(245,240,232,0.35);
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.07);
+            color: rgba(245, 240, 232, 0.35);
             display: flex;
-            align-items: center; justify-content: center;
+            align-items: center;
+            justify-content: center;
             cursor: pointer;
             font-size: 0.85rem;
             transition: all 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
@@ -3158,24 +3841,27 @@
         }
 
         .bc-share-close:hover {
-            background: rgba(201,168,76,0.12);
+            background: rgba(201, 168, 76, 0.12);
             color: #C9A84C;
-            border-color: rgba(201,168,76,0.35);
+            border-color: rgba(201, 168, 76, 0.35);
             transform: rotate(90deg) scale(1.1);
-            box-shadow: 0 0 14px rgba(201,168,76,0.2);
+            box-shadow: 0 0 14px rgba(201, 168, 76, 0.2);
         }
 
         /* ─── Icon: animated halo ─── */
         .bc-share-icon-wrap {
-            width: 56px; height: 56px;
+            width: 56px;
+            height: 56px;
             margin: 0 auto 1.4rem;
             border-radius: 50%;
             background: linear-gradient(135deg,
-                rgba(201,168,76,0.25) 0%,
-                rgba(201,168,76,0.06) 100%);
-            border: 1px solid rgba(201,168,76,0.4);
+                    rgba(201, 168, 76, 0.25) 0%,
+                    rgba(201, 168, 76, 0.06) 100%);
+            border: 1px solid rgba(201, 168, 76, 0.4);
             color: #C9A84C;
-            display: flex; align-items: center; justify-content: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
             font-size: 1.35rem;
             animation: shareIconPulse 2.4s ease-in-out infinite;
             position: relative;
@@ -3187,7 +3873,7 @@
             position: absolute;
             inset: -6px;
             border-radius: 50%;
-            border: 1px solid rgba(201,168,76,0.12);
+            border: 1px solid rgba(201, 168, 76, 0.12);
         }
 
         /* ─── Eyebrow label ─── */
@@ -3195,7 +3881,7 @@
             font-size: 0.6rem;
             text-transform: uppercase;
             letter-spacing: 4px;
-            color: rgba(201,168,76,0.6);
+            color: rgba(201, 168, 76, 0.6);
             font-weight: 600;
             margin-bottom: 0.55rem;
             display: flex;
@@ -3210,7 +3896,7 @@
             flex: 1;
             max-width: 35px;
             height: 1px;
-            background: rgba(201,168,76,0.25);
+            background: rgba(201, 168, 76, 0.25);
         }
 
         /* ─── Product title ─── */
@@ -3223,9 +3909,9 @@
             letter-spacing: -0.02em;
             /* Subtle gold shimmer on text */
             background: linear-gradient(90deg,
-                #F5F0E8 0%, #F5F0E8 30%,
-                #E8C85E 50%,
-                #F5F0E8 70%, #F5F0E8 100%);
+                    #F5F0E8 0%, #F5F0E8 30%,
+                    #E8C85E 50%,
+                    #F5F0E8 70%, #F5F0E8 100%);
             background-size: 200% auto;
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
@@ -3244,7 +3930,7 @@
         /* ─── Message preview ─── */
         .bc-share-message-wrap {
             background: rgba(4, 6, 4, 0.7);
-            border: 1px solid rgba(201,168,76,0.10);
+            border: 1px solid rgba(201, 168, 76, 0.10);
             border-radius: 14px;
             padding: 1.2rem 1.3rem;
             position: relative;
@@ -3255,9 +3941,11 @@
         .bc-share-message-wrap::before {
             content: '';
             position: absolute;
-            top: 0; left: -100%;
-            width: 60%; height: 100%;
-            background: linear-gradient(to right, transparent, rgba(201,168,76,0.04), transparent);
+            top: 0;
+            left: -100%;
+            width: 60%;
+            height: 100%;
+            background: linear-gradient(to right, transparent, rgba(201, 168, 76, 0.04), transparent);
             animation: shareGoldSweep 3.5s ease infinite 0.8s;
             pointer-events: none;
         }
@@ -3267,7 +3955,7 @@
             font-weight: 600;
             letter-spacing: 2.5px;
             text-transform: uppercase;
-            color: rgba(201,168,76,0.7);
+            color: rgba(201, 168, 76, 0.7);
             margin-bottom: 0.9rem;
             display: flex;
             align-items: center;
@@ -3282,20 +3970,23 @@
         .bc-share-message {
             font-family: var(--ff-body);
             font-size: 0.82rem;
-            color: rgba(245,240,232,0.65);
+            color: rgba(245, 240, 232, 0.65);
             line-height: 1.75;
             white-space: pre-wrap;
             max-height: 115px;
             overflow-y: auto;
             padding-right: 0.4rem;
             scrollbar-width: thin;
-            scrollbar-color: rgba(201,168,76,0.25) transparent;
+            scrollbar-color: rgba(201, 168, 76, 0.25) transparent;
             animation: shareMsgReveal 0.5s ease 0.3s both;
         }
 
-        .bc-share-message::-webkit-scrollbar { width: 3px; }
+        .bc-share-message::-webkit-scrollbar {
+            width: 3px;
+        }
+
         .bc-share-message::-webkit-scrollbar-thumb {
-            background: linear-gradient(to bottom, rgba(201,168,76,0.5), rgba(201,168,76,0.15));
+            background: linear-gradient(to bottom, rgba(201, 168, 76, 0.5), rgba(201, 168, 76, 0.15));
             border-radius: 10px;
         }
 
@@ -3314,16 +4005,16 @@
             justify-content: center;
             gap: 0.65rem;
             padding: 1.3rem 0;
-            background: rgba(255,255,255,0.025);
-            border: 1px solid rgba(255,255,255,0.07);
+            background: rgba(255, 255, 255, 0.025);
+            border: 1px solid rgba(255, 255, 255, 0.07);
             border-radius: 16px;
             cursor: pointer;
             overflow: hidden;
             transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1),
-                        border-color 0.35s ease,
-                        background 0.35s ease,
-                        box-shadow 0.4s ease;
-            color: rgba(245,240,232,0.7);
+                border-color 0.35s ease,
+                background 0.35s ease,
+                box-shadow 0.4s ease;
+            color: rgba(245, 240, 232, 0.7);
             text-decoration: none;
         }
 
@@ -3331,20 +4022,24 @@
         .bc-share-channel::before {
             content: '';
             position: absolute;
-            top: 0; left: -80%;
-            width: 50%; height: 100%;
-            background: linear-gradient(to right, transparent, rgba(255,255,255,0.05), transparent);
+            top: 0;
+            left: -80%;
+            width: 50%;
+            height: 100%;
+            background: linear-gradient(to right, transparent, rgba(255, 255, 255, 0.05), transparent);
             transform: skewX(-15deg);
             transition: left 0.6s ease;
             pointer-events: none;
         }
 
-        .bc-share-channel:hover::before { left: 140%; }
+        .bc-share-channel:hover::before {
+            left: 140%;
+        }
 
         .bc-share-channel i {
             font-size: 1.6rem;
             transition: transform 0.45s cubic-bezier(0.34, 1.56, 0.64, 1),
-                        color 0.3s ease;
+                color 0.3s ease;
         }
 
         .bc-share-channel span {
@@ -3357,36 +4052,45 @@
 
         .bc-share-channel:hover {
             transform: translateY(-5px) scale(1.02);
-            border-color: rgba(201,168,76,0.35);
-            background: rgba(201,168,76,0.05);
-            box-shadow: 0 14px 32px rgba(0,0,0,0.4),
-                        0 0 20px rgba(201,168,76,0.08);
+            border-color: rgba(201, 168, 76, 0.35);
+            background: rgba(201, 168, 76, 0.05);
+            box-shadow: 0 14px 32px rgba(0, 0, 0, 0.4),
+                0 0 20px rgba(201, 168, 76, 0.08);
             color: #C9A84C;
         }
 
-        .bc-share-channel:hover i { transform: scale(1.22) translateY(-3px); }
-        .bc-share-channel:hover span { color: #C9A84C; }
+        .bc-share-channel:hover i {
+            transform: scale(1.22) translateY(-3px);
+        }
+
+        .bc-share-channel:hover span {
+            color: #C9A84C;
+        }
 
         /* WhatsApp: distinct green glow */
         .bc-share-channel--wa {
-            background: rgba(37,211,102,0.03);
-            border-color: rgba(37,211,102,0.10);
+            background: rgba(37, 211, 102, 0.03);
+            border-color: rgba(37, 211, 102, 0.10);
         }
 
         .bc-share-channel--wa:hover {
-            background: rgba(37,211,102,0.07);
-            border-color: rgba(37,211,102,0.45);
+            background: rgba(37, 211, 102, 0.07);
+            border-color: rgba(37, 211, 102, 0.45);
             color: #25D366;
-            box-shadow: 0 14px 32px rgba(0,0,0,0.4),
-                        0 0 24px rgba(37,211,102,0.12);
+            box-shadow: 0 14px 32px rgba(0, 0, 0, 0.4),
+                0 0 24px rgba(37, 211, 102, 0.12);
         }
 
         .bc-share-channel--wa:hover i,
-        .bc-share-channel--wa:hover span { color: #25D366; }
+        .bc-share-channel--wa:hover span {
+            color: #25D366;
+        }
 
         /* Copy: link icon, gold on hover */
         .bc-share-channel--copy:hover i,
-        .bc-share-channel--copy:hover span { color: #E8C85E; }
+        .bc-share-channel--copy:hover span {
+            color: #E8C85E;
+        }
 
         /* Native / System share: full-width minimal row */
         .bc-share-channel--native {
@@ -3396,44 +4100,61 @@
             padding: 1rem 1.5rem;
             background: transparent;
             border-style: dashed;
-            border-color: rgba(255,255,255,0.06);
+            border-color: rgba(255, 255, 255, 0.06);
         }
 
-        .bc-share-channel--native i { font-size: 1rem; }
+        .bc-share-channel--native i {
+            font-size: 1rem;
+        }
 
         /* Success state */
         .bc-share-channel--success {
-            background: rgba(201,168,76,0.12) !important;
-            border-color: rgba(201,168,76,0.5) !important;
+            background: rgba(201, 168, 76, 0.12) !important;
+            border-color: rgba(201, 168, 76, 0.5) !important;
             color: #C9A84C !important;
             transform: translateY(-2px) scale(0.98) !important;
-            box-shadow: 0 6px 16px rgba(201,168,76,0.15) !important;
+            box-shadow: 0 6px 16px rgba(201, 168, 76, 0.15) !important;
         }
 
         /* ─── Footer note ─── */
         .bc-share-footer-note {
             text-align: center;
             font-size: 0.68rem;
-            color: rgba(245,240,232,0.22);
+            color: rgba(245, 240, 232, 0.22);
             font-style: italic;
             letter-spacing: 0.2px;
             line-height: 1.6;
             padding-top: 0.3rem;
-            border-top: 1px solid rgba(255,255,255,0.04);
+            border-top: 1px solid rgba(255, 255, 255, 0.04);
         }
 
         /* ─── Responsive ─── */
         @media (max-width: 500px) {
-            .bc-share-panel { width: 95vw; }
-            .bc-share-hero { padding: 1.8rem 1.5rem 1.4rem; }
-            .bc-share-body { padding: 1.4rem 1.5rem 1.6rem; }
-            .bc-share-channels { gap: 0.7rem; }
-            .bc-share-title { font-size: 1.3rem; }
+            .bc-share-panel {
+                width: 95vw;
+            }
+
+            .bc-share-hero {
+                padding: 1.8rem 1.5rem 1.4rem;
+            }
+
+            .bc-share-body {
+                padding: 1.4rem 1.5rem 1.6rem;
+            }
+
+            .bc-share-channels {
+                gap: 0.7rem;
+            }
+
+            .bc-share-title {
+                font-size: 1.3rem;
+            }
         }
 
         .bc-share-panel {
             position: fixed;
-            top: 50%; left: 50%;
+            top: 50%;
+            left: 50%;
             transform: translate(-50%, -45%) scale(0.95);
             width: 90%;
             max-width: 440px;
@@ -3444,19 +4165,21 @@
             z-index: 100000;
             opacity: 0;
             pointer-events: none;
-            box-shadow: 0 40px 100px rgba(0,0,0,0.8),
-                        0 0 40px rgba(201, 168, 76, 0.05),
-                        inset 0 1px 0 rgba(255, 255, 255, 0.05);
+            box-shadow: 0 40px 100px rgba(0, 0, 0, 0.8),
+                0 0 40px rgba(201, 168, 76, 0.05),
+                inset 0 1px 0 rgba(255, 255, 255, 0.05);
             transition: opacity 0.4s cubic-bezier(0.16, 1, 0.3, 1),
-                        transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+                transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
         }
 
         /* Ambient glow */
         .bc-share-panel::before {
             content: '';
             position: absolute;
-            top: -20%; left: -20%;
-            width: 140%; height: 140%;
+            top: -20%;
+            left: -20%;
+            width: 140%;
+            height: 140%;
             background: radial-gradient(circle at 50% 0%, rgba(201, 168, 76, 0.12) 0%, transparent 60%);
             pointer-events: none;
             z-index: -1;
@@ -3476,14 +4199,17 @@
 
         .bc-share-close {
             position: absolute;
-            top: 1.2rem; right: 1.2rem;
-            width: 36px; height: 36px;
+            top: 1.2rem;
+            right: 1.2rem;
+            width: 36px;
+            height: 36px;
             border-radius: 50%;
-            background: rgba(255,255,255,0.03);
-            border: 1px solid rgba(255,255,255,0.06);
-            color: rgba(245,240,232,0.4);
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            color: rgba(245, 240, 232, 0.4);
             display: flex;
-            align-items: center; justify-content: center;
+            align-items: center;
+            justify-content: center;
             cursor: pointer;
             transition: all 0.3s ease;
         }
@@ -3501,13 +4227,16 @@
         }
 
         .bc-share-icon-wrap {
-            width: 48px; height: 48px;
+            width: 48px;
+            height: 48px;
             margin: 0 auto 1.2rem;
             border-radius: 50%;
             background: linear-gradient(135deg, rgba(201, 168, 76, 0.2), rgba(201, 168, 76, 0.05));
             border: 1px solid rgba(201, 168, 76, 0.3);
             color: #C9A84C;
-            display: flex; align-items: center; justify-content: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
             font-size: 1.2rem;
             box-shadow: 0 8px 24px rgba(201, 168, 76, 0.15);
         }
@@ -3527,12 +4256,12 @@
             color: #F5F0E8;
             font-weight: 300;
             line-height: 1.2;
-            text-shadow: 0 2px 10px rgba(0,0,0,0.5);
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
         }
 
         .bc-share-message-wrap {
             background: rgba(6, 8, 7, 0.6);
-            border: 1px solid rgba(255,255,255,0.04);
+            border: 1px solid rgba(255, 255, 255, 0.04);
             border-radius: 12px;
             padding: 1.2rem;
             margin-bottom: 2rem;
@@ -3546,10 +4275,13 @@
             color: #C9A84C;
             margin-bottom: 0.8rem;
             display: flex;
-            align-items: center; gap: 6px;
+            align-items: center;
+            gap: 6px;
         }
 
-        .bc-share-message-label i { font-size: 0.6rem; }
+        .bc-share-message-label i {
+            font-size: 0.6rem;
+        }
 
         .bc-share-message {
             font-family: var(--ff-body);
@@ -3561,11 +4293,17 @@
             overflow-y: auto;
             padding-right: 0.5rem;
             scrollbar-width: thin;
-            scrollbar-color: rgba(201,168,76,0.3) transparent;
+            scrollbar-color: rgba(201, 168, 76, 0.3) transparent;
         }
 
-        .bc-share-message::-webkit-scrollbar { width: 4px; }
-        .bc-share-message::-webkit-scrollbar-thumb { background: rgba(201,168,76,0.3); border-radius: 10px; }
+        .bc-share-message::-webkit-scrollbar {
+            width: 4px;
+        }
+
+        .bc-share-message::-webkit-scrollbar-thumb {
+            background: rgba(201, 168, 76, 0.3);
+            border-radius: 10px;
+        }
 
         .bc-share-channels {
             display: grid;
@@ -3581,8 +4319,8 @@
             justify-content: center;
             gap: 0.8rem;
             padding: 1.2rem 0;
-            background: rgba(255,255,255,0.03);
-            border: 1px solid rgba(255,255,255,0.06);
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.06);
             border-radius: 14px;
             cursor: pointer;
             transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
@@ -3605,17 +4343,19 @@
             background: rgba(201, 168, 76, 0.08);
             border-color: rgba(201, 168, 76, 0.4);
             transform: translateY(-4px);
-            box-shadow: 0 10px 20px rgba(0,0,0,0.2), 0 0 15px rgba(201,168,76,0.1);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2), 0 0 15px rgba(201, 168, 76, 0.1);
             color: #C9A84C;
         }
 
-        .bc-share-channel:hover i { transform: scale(1.15) translateY(-2px); }
+        .bc-share-channel:hover i {
+            transform: scale(1.15) translateY(-2px);
+        }
 
         .bc-share-channel--wa:hover {
             background: rgba(37, 211, 102, 0.08);
             border-color: rgba(37, 211, 102, 0.4);
             color: #25D366;
-            box-shadow: 0 10px 20px rgba(0,0,0,0.2), 0 0 15px rgba(37,211,102,0.1);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2), 0 0 15px rgba(37, 211, 102, 0.1);
         }
 
         .bc-share-channel--native {
@@ -3626,7 +4366,9 @@
             border-style: dashed;
         }
 
-        .bc-share-channel--native i { font-size: 1.1rem; }
+        .bc-share-channel--native i {
+            font-size: 1.1rem;
+        }
 
         .bc-share-channel--success {
             background: rgba(201, 168, 76, 0.15) !important;
@@ -3643,8 +4385,13 @@
         }
 
         @media (max-width: 500px) {
-            .bc-share-panel { padding: 2rem 1.5rem; }
-            .bc-share-channels { gap: 0.8rem; }
+            .bc-share-panel {
+                padding: 2rem 1.5rem;
+            }
+
+            .bc-share-channels {
+                gap: 0.8rem;
+            }
         }
     </style>
 </head>
@@ -4464,379 +5211,368 @@
 
 
     <!-- ═══════════════ PRODUCTS SECTION ═══════════════ -->
-    <section class="section-padding container">
-        <div style="text-align: center; margin-bottom: 4rem;">
-            <span class="section-label">Handpicked for You</span>
-            <h2 class="section-heading">The Curated <em>Collection</em></h2>
-            <p style="color: var(--clr-text-light); max-width: 500px; margin: 0.5rem auto 0;">Floating artisanal bars
-                designed for your specific skin needs.</p>
-        </div>
-        <div class="products-grid">
-            <!-- Product: Red Sandalwood Herbal Bar -->
-            <div class="product-card product-card--highlight" data-name="Red Sandalwood Herbal Bar" data-price="449">
-                <div class="product-card__image" style="background-color: #F8EDEA;">
-                    <span class="product-card__new-ribbon">✦ NEW</span>
-                    <span class="product-card__badge product-card__badge--gold">Premium</span>
-                    <a href="product-red-sandalwood.html"><a href="product-red-sandalwood.html"><img
-                                src="assets/product_red_sandalwood.png"
-                                alt="Bloom Cure Red Sandalwood Herbal Bar"></a></a>
-                </div>
-                <div class="product-card__info">
-                    <div class="product-card__details">
-                        <a href="product-red-sandalwood.html"
-                            style="text-decoration:none; color:inherit; transition: color 0.3s ease;"
-                            onmouseover="this.style.color='var(--clr-sage)'" onmouseout="this.style.color='inherit'">
-                            <h3 style="margin-bottom: 0.2rem;">Red Sandalwood Herbal Bar</h3>
-                        </a>
-                        <p
-                            style="font-size: 0.65rem; text-transform: uppercase; letter-spacing: 1px; color: var(--clr-gold); margin-bottom: 0.5rem; font-weight: 700;">
-                            Handcrafted Premium Cold-Processed Soap</p>
-                        <p class="product-card__desc"
-                            style="font-weight: 500; color: var(--clr-text); margin-bottom: 0.5rem; font-size: 0.85rem; line-height: 1.4;">
-                            Premium red sandalwood for refined, radiant skin.</p>
-                        <p style="font-size: 0.8rem; color: var(--clr-text-light); margin-bottom: 0.4rem;">Pure
-                            Sandalwood • Cold-Pressed Oils • Saffron</p>
-                        <p style="font-size: 0.75rem; color: var(--clr-sage); font-style: italic; margin-bottom: 1rem;">
-                            <i class="fa-solid fa-spa" style="margin-right:4px;"></i>Woody & earthy aroma
-                        </p>
-                    </div>
-                    <div class="product-card__price-row" style="align-items: flex-end; margin-bottom: 0.8rem;">
-                        <div>
-                            <span class="product-card__price price" data-price="449">₹449</span>
-                        </div>
-                        <div class="product-card__rating">
-                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                                class="fa-solid fa-star"></i>
-                            <span>5.0 <span
-                                    style="font-size: 0.65rem; color: var(--clr-text-light); font-weight: normal;">(128
-                                    reviews)</span></span>
-                        </div>
-                    </div>
-                    <div
-                        style="text-align: center; margin-bottom: 1rem; border-top: 1px dashed rgba(26, 46, 32, 0.1); border-bottom: 1px dashed rgba(26, 46, 32, 0.1); padding: 0.4rem 0;">
-                        <span
-                            style="font-size: 0.65rem; color: var(--clr-dark-green); text-transform: uppercase; letter-spacing: 1.5px; font-weight: 700;">Small
-                            Batch • Limited Availability</span>
-                    </div>
-                    <div class="product-card__actions">
-                        <button class="btn-add-cart" onclick="addToCart(this)"><i class="fa-solid fa-bag-shopping"></i>
-                            Add to Cart</button>
-                        <button class="btn-buy-now" onclick="buyNow(this)"><i class="fa-brands fa-whatsapp"></i> Buy
-                            Now</button>
-                        <button class="btn-share" onclick="shareProduct(this)" title="Share Product"><i
-                                class="fa-solid fa-share-nodes"></i></button>
-                    </div>
-                </div>
-            </div>
-            <!-- Product 2 -->
-            <div class="product-card" data-name="Neem Purify" data-price="399">
-                <div class="product-card__image" style="background-color: #F2F5EF;">
-                    <span class="product-card__badge product-card__badge--green">Organic</span>
-                    <a href="product-neem.html"><img src="assets/product_neem.png" alt="Neem Purify Soap"></a>
-                </div>
-                <div class="product-card__info">
-                    <div class="product-card__details">
-                        <a href="product-neem.html"
-                            style="text-decoration:none; color:inherit; transition: color 0.3s ease;"
-                            onmouseover="this.style.color='var(--clr-sage)'" onmouseout="this.style.color='inherit'">
-                            <h3 style="margin-bottom: 0.2rem;">Neem Purify</h3>
-                        </a>
-                        <p
-                            style="font-size: 0.65rem; text-transform: uppercase; letter-spacing: 1px; color: var(--clr-gold); margin-bottom: 0.5rem; font-weight: 700;">
-                            Handcrafted Premium Cold-Processed Soap</p>
-                        <p class="product-card__desc"
-                            style="font-weight: 500; color: var(--clr-text); margin-bottom: 0.5rem; font-size: 0.85rem; line-height: 1.4;">
-                            Deep cleansing antibacterial neem & tea tree oil.</p>
-                        <p style="font-size: 0.8rem; color: var(--clr-text-light); margin-bottom: 0.4rem;">Organic Neem
-                            • Tea Tree • Aloe Vera</p>
-                        <p style="font-size: 0.75rem; color: var(--clr-sage); font-style: italic; margin-bottom: 1rem;">
-                            <i class="fa-solid fa-spa" style="margin-right:4px;"></i>Crisp herbal aroma
-                        </p>
-                    </div>
-                    <div class="product-card__price-row" style="align-items: flex-end; margin-bottom: 0.8rem;">
-                        <div>
-                            <span class="product-card__price price" data-price="399">₹399</span>
-                        </div>
-                        <div class="product-card__rating">
-                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                                class="fa-regular fa-star"></i>
-                            <span>4.0 <span
-                                    style="font-size: 0.65rem; color: var(--clr-text-light); font-weight: normal;">(96
-                                    reviews)</span></span>
-                        </div>
-                    </div>
-                    <div
-                        style="text-align: center; margin-bottom: 1rem; border-top: 1px dashed rgba(26, 46, 32, 0.1); border-bottom: 1px dashed rgba(26, 46, 32, 0.1); padding: 0.4rem 0;">
-                        <span
-                            style="font-size: 0.65rem; color: var(--clr-dark-green); text-transform: uppercase; letter-spacing: 1.5px; font-weight: 700;">Small
-                            Batch • Limited Availability</span>
-                    </div>
-                    <div class="product-card__actions">
-                        <button class="btn-add-cart" onclick="addToCart(this)"><i class="fa-solid fa-bag-shopping"></i>
-                            Add to Cart</button>
-                        <button class="btn-buy-now" onclick="buyNow(this)"><i class="fa-brands fa-whatsapp"></i> Buy
-                            Now</button>
-                        <button class="btn-share" onclick="shareProduct(this)" title="Share Product"><i
-                                class="fa-solid fa-share-nodes"></i></button>
-                    </div>
-                </div>
+    <section class="prem-products-section">
+        <div class="container">
+            <div class="prem-section-head">
+                <div class="prem-eyebrow">Handpicked for You</div>
+                <h2 class="prem-section-title">The Curated <em>Collection</em></h2>
+                <p class="prem-section-desc">Artisanal bars cold-crafted in small batches, designed to heal, nourish,
+                    and delight your skin naturally.</p>
             </div>
 
-            <!-- Product 7 -->
-            <div class="product-card product-card--highlight" data-name="Soap Nut Power" data-price="349">
-                <div class="product-card__image" style="background-color: #F5F0E6;">
-                    <span class="product-card__new-ribbon">✦ NEW</span>
-                    <span class="product-card__badge product-card__badge--gold">Ayurvedic</span>
-                    <a href="product-soapnut.html"><a href="product-soapnut.html"><a href="product-soapnut.html"><img
-                                    src="assets/product_soapnut.png" alt="Soap Nut Power Soap"></a></a></a>
-                </div>
-                <div class="product-card__info">
-                    <div class="product-card__details">
-                        <a href="product-soapnut.html"
-                            style="text-decoration:none; color:inherit; transition: color 0.3s ease;"
-                            onmouseover="this.style.color='var(--clr-sage)'" onmouseout="this.style.color='inherit'">
-                            <h3 style="margin-bottom: 0.2rem;">Soap Nut Power</h3>
+            <div class="prem-grid">
+
+                <!-- Card 1: Red Sandalwood -->
+                <div class="prem-card" data-name="Red Sandalwood Herbal Bar" data-price="449">
+                    <div class="prem-card__img-wrap">
+                        <span class="prem-card__badge prem-badge--gold">Premium</span>
+                        <span class="prem-card__new-tag">✦ New</span>
+                        <a href="product-red-sandalwood.html">
+                            <img src="assets/product_red_sandalwood.png" alt="Bloom Cure Red Sandalwood Herbal Bar">
                         </a>
-                        <p
-                            style="font-size: 0.65rem; text-transform: uppercase; letter-spacing: 1px; color: var(--clr-gold); margin-bottom: 0.5rem; font-weight: 700;">
-                            Handcrafted Premium Cold-Processed Soap</p>
-                        <p class="product-card__desc"
-                            style="font-weight: 500; color: var(--clr-text); margin-bottom: 0.5rem; font-size: 0.85rem; line-height: 1.4;">
-                            Natural reetha cleanser for silky, healthy skin.</p>
-                        <p style="font-size: 0.8rem; color: var(--clr-text-light); margin-bottom: 0.4rem;">Reetha
-                            Extracts • Shikakai • Coconut Oil</p>
-                        <p style="font-size: 0.75rem; color: var(--clr-sage); font-style: italic; margin-bottom: 1rem;">
-                            <i class="fa-solid fa-spa" style="margin-right:4px;"></i>Mild natural scent
-                        </p>
-                    </div>
-                    <div class="product-card__price-row" style="align-items: flex-end; margin-bottom: 0.8rem;">
-                        <div>
-                            <span class="product-card__price price" data-price="100">₹100</span>
-                        </div>
-                        <div class="product-card__rating">
-                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                                class="fa-solid fa-star-half-stroke"></i>
-                            <span>4.5 <span
-                                    style="font-size: 0.65rem; color: var(--clr-text-light); font-weight: normal;">(112
-                                    reviews)</span></span>
+                        <div class="prem-card__overlay">
+                            <button class="prem-card__quick-btn" onclick="addToCart(this)"><i
+                                    class="fa-solid fa-bag-shopping"></i> &nbsp;Quick Add</button>
                         </div>
                     </div>
-                    <div
-                        style="text-align: center; margin-bottom: 1rem; border-top: 1px dashed rgba(26, 46, 32, 0.1); border-bottom: 1px dashed rgba(26, 46, 32, 0.1); padding: 0.4rem 0;">
-                        <span
-                            style="font-size: 0.65rem; color: var(--clr-dark-green); text-transform: uppercase; letter-spacing: 1.5px; font-weight: 700;">Small
-                            Batch • Limited Availability</span>
-                    </div>
-                    <div class="product-card__actions">
-                        <button class="btn-add-cart" onclick="addToCart(this)"><i class="fa-solid fa-bag-shopping"></i>
-                            Add to Cart</button>
-                        <button class="btn-buy-now" onclick="buyNow(this)"><i class="fa-brands fa-whatsapp"></i> Buy
-                            Now</button>
-                        <button class="btn-share" onclick="shareProduct(this)" title="Share Product"><i
-                                class="fa-solid fa-share-nodes"></i></button>
+                    <div class="prem-card__info">
+                        <p class="prem-card__type">Handcrafted · Cold-Processed</p>
+                        <a href="product-red-sandalwood.html" class="prem-card__name">Red Sandalwood Herbal Bar</a>
+                        <p class="prem-card__desc">Premium red sandalwood for refined, radiant skin.</p>
+                        <div class="prem-card__chips">
+                            <span class="prem-chip">Pure Sandalwood</span>
+                            <span class="prem-chip">Cold-Pressed Oils</span>
+                            <span class="prem-chip">Saffron</span>
+                        </div>
+                        <p class="prem-card__aroma"><i class="fa-solid fa-spa"></i> Woody &amp; earthy aroma</p>
+                        <div class="prem-card__price-row">
+                            <span class="prem-card__price" data-price="449">₹449</span>
+                            <div class="prem-card__rating">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i>
+                                <span>5.0 <small>(128)</small></span>
+                            </div>
+                        </div>
+                        <div class="prem-card__actions">
+                            <button class="prem-btn-cart" onclick="addToCart(this)"><i
+                                    class="fa-solid fa-bag-shopping"></i> Add to Cart</button>
+                            <button class="prem-btn-wa" onclick="buyNow(this)"><i class="fa-brands fa-whatsapp"></i>
+                                Buy</button>
+                            <button class="prem-btn-share" onclick="shareProduct(this)" title="Share"><i
+                                    class="fa-solid fa-share-nodes"></i></button>
+                        </div>
+                        <div class="prem-card__scarcity"><i class="fa-solid fa-fire-flame-curved"></i> Small Batch ·
+                            Limited Availability</div>
                     </div>
                 </div>
-            </div>
-            <!-- Product 8 -->
-            <div class="product-card product-card--highlight" data-name="Seegekai" data-price="399">
-                <div class="product-card__image" style="background-color: #EBF2EB;">
-                    <span class="product-card__new-ribbon">✦ NEW</span>
-                    <span class="product-card__badge product-card__badge--green">Herbal</span>
-                    <a href="product-seegekai.html"><a href="product-seegekai.html"><img
-                                src="assets/product_shikakai.png" alt="Seegekai Soap"></a></a>
-                </div>
-                <div class="product-card__info">
-                    <div class="product-card__details">
-                        <a href="product-seegekai.html"
-                            style="text-decoration:none; color:inherit; transition: color 0.3s ease;"
-                            onmouseover="this.style.color='var(--clr-sage)'" onmouseout="this.style.color='inherit'">
-                            <h3 style="margin-bottom: 0.2rem;">Seegekai</h3>
+
+                <!-- Card 2: Neem Purify -->
+                <div class="prem-card" data-name="Neem Purify" data-price="399">
+                    <div class="prem-card__img-wrap">
+                        <span class="prem-card__badge prem-badge--green">Organic</span>
+                        <a href="product-neem.html">
+                            <img src="assets/product_neem.png" alt="Neem Purify Soap">
                         </a>
-                        <p
-                            style="font-size: 0.65rem; text-transform: uppercase; letter-spacing: 1px; color: var(--clr-gold); margin-bottom: 0.5rem; font-weight: 700;">
-                            Handcrafted Premium Cold-Processed Soap</p>
-                        <p class="product-card__desc"
-                            style="font-weight: 500; color: var(--clr-text); margin-bottom: 0.5rem; font-size: 0.85rem; line-height: 1.4;">
-                            Shikakai-infused deep cleansing and shine.</p>
-                        <p style="font-size: 0.8rem; color: var(--clr-text-light); margin-bottom: 0.4rem;">Shikakai •
-                            Amla Herbs • Hair Health Extracts</p>
-                        <p style="font-size: 0.75rem; color: var(--clr-sage); font-style: italic; margin-bottom: 1rem;">
-                            <i class="fa-solid fa-spa" style="margin-right:4px;"></i>Traditional earthy scent
-                        </p>
-                    </div>
-                    <div class="product-card__price-row" style="align-items: flex-end; margin-bottom: 0.8rem;">
-                        <div>
-                            <span class="product-card__price price" data-price="149">₹149</span>
-                        </div>
-                        <div class="product-card__rating">
-                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                                class="fa-regular fa-star"></i>
-                            <span>4.0 <span
-                                    style="font-size: 0.65rem; color: var(--clr-text-light); font-weight: normal;">(84
-                                    reviews)</span></span>
+                        <div class="prem-card__overlay">
+                            <button class="prem-card__quick-btn" onclick="addToCart(this)"><i
+                                    class="fa-solid fa-bag-shopping"></i> &nbsp;Quick Add</button>
                         </div>
                     </div>
-                    <div
-                        style="text-align: center; margin-bottom: 1rem; border-top: 1px dashed rgba(26, 46, 32, 0.1); border-bottom: 1px dashed rgba(26, 46, 32, 0.1); padding: 0.4rem 0;">
-                        <span
-                            style="font-size: 0.65rem; color: var(--clr-dark-green); text-transform: uppercase; letter-spacing: 1.5px; font-weight: 700;">Small
-                            Batch • Limited Availability</span>
-                    </div>
-                    <div class="product-card__actions">
-                        <button class="btn-add-cart" onclick="addToCart(this)"><i class="fa-solid fa-bag-shopping"></i>
-                            Add to Cart</button>
-                        <button class="btn-buy-now" onclick="buyNow(this)"><i class="fa-brands fa-whatsapp"></i> Buy
-                            Now</button>
-                        <button class="btn-share" onclick="shareProduct(this)" title="Share Product"><i
-                                class="fa-solid fa-share-nodes"></i></button>
+                    <div class="prem-card__info">
+                        <p class="prem-card__type">Handcrafted · Cold-Processed</p>
+                        <a href="product-neem.html" class="prem-card__name">Neem Purify</a>
+                        <p class="prem-card__desc">Deep cleansing antibacterial neem &amp; tea tree oil.</p>
+                        <div class="prem-card__chips">
+                            <span class="prem-chip">Organic Neem</span>
+                            <span class="prem-chip">Tea Tree</span>
+                            <span class="prem-chip">Aloe Vera</span>
+                        </div>
+                        <p class="prem-card__aroma"><i class="fa-solid fa-spa"></i> Crisp herbal aroma</p>
+                        <div class="prem-card__price-row">
+                            <span class="prem-card__price" data-price="399">₹399</span>
+                            <div class="prem-card__rating">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-regular fa-star"></i>
+                                <span>4.0 <small>(96)</small></span>
+                            </div>
+                        </div>
+                        <div class="prem-card__actions">
+                            <button class="prem-btn-cart" onclick="addToCart(this)"><i
+                                    class="fa-solid fa-bag-shopping"></i> Add to Cart</button>
+                            <button class="prem-btn-wa" onclick="buyNow(this)"><i class="fa-brands fa-whatsapp"></i>
+                                Buy</button>
+                            <button class="prem-btn-share" onclick="shareProduct(this)" title="Share"><i
+                                    class="fa-solid fa-share-nodes"></i></button>
+                        </div>
+                        <div class="prem-card__scarcity"><i class="fa-solid fa-fire-flame-curved"></i> Small Batch ·
+                            Limited Availability</div>
                     </div>
                 </div>
-            </div>
-            <!-- Product 9 -->
-            <div class="product-card product-card--highlight" data-name="Besan" data-price="299">
-                <div class="product-card__image" style="background-color: #FDF8ED;">
-                    <span class="product-card__new-ribbon">✦ NEW</span>
-                    <span class="product-card__badge product-card__badge--gold">Glow</span>
-                    <a href="product-besan.html"><img src="assets/product_besan.png" alt="Besan Soap"></a>
-                </div>
-                <div class="product-card__info">
-                    <div class="product-card__details">
-                        <a href="product-besan.html"
-                            style="text-decoration:none; color:inherit; transition: color 0.3s ease;"
-                            onmouseover="this.style.color='var(--clr-sage)'" onmouseout="this.style.color='inherit'">
-                            <h3 style="margin-bottom: 0.2rem;">Besan</h3>
+
+                <!-- Card 3: Soap Nut Power -->
+                <div class="prem-card" data-name="Soap Nut Power" data-price="100">
+                    <div class="prem-card__img-wrap">
+                        <span class="prem-card__badge prem-badge--gold">Ayurvedic</span>
+                        <span class="prem-card__new-tag">✦ New</span>
+                        <a href="product-soapnut.html">
+                            <img src="assets/product_soapnut.png" alt="Soap Nut Power Soap">
                         </a>
-                        <p
-                            style="font-size: 0.65rem; text-transform: uppercase; letter-spacing: 1px; color: var(--clr-gold); margin-bottom: 0.5rem; font-weight: 700;">
-                            Handcrafted Premium Cold-Processed Soap</p>
-                        <p class="product-card__desc"
-                            style="font-weight: 500; color: var(--clr-text); margin-bottom: 0.5rem; font-size: 0.85rem; line-height: 1.4;">
-                            Traditional gram flour for glowing, beautiful skin.</p>
-                        <p style="font-size: 0.8rem; color: var(--clr-text-light); margin-bottom: 0.4rem;">Gram Flour •
-                            Turmeric • Raw Milk extracts</p>
-                        <p style="font-size: 0.75rem; color: var(--clr-sage); font-style: italic; margin-bottom: 1rem;">
-                            <i class="fa-solid fa-spa" style="margin-right:4px;"></i>Warm wholesome aroma
-                        </p>
-                    </div>
-                    <div class="product-card__price-row" style="align-items: flex-end; margin-bottom: 0.8rem;">
-                        <div>
-                            <span class="product-card__price price" data-price="109">₹109</span>
-                        </div>
-                        <div class="product-card__rating">
-                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                                class="fa-solid fa-star"></i>
-                            <span>5.0 <span
-                                    style="font-size: 0.65rem; color: var(--clr-text-light); font-weight: normal;">(154
-                                    reviews)</span></span>
+                        <div class="prem-card__overlay">
+                            <button class="prem-card__quick-btn" onclick="addToCart(this)"><i
+                                    class="fa-solid fa-bag-shopping"></i> &nbsp;Quick Add</button>
                         </div>
                     </div>
-                    <div
-                        style="text-align: center; margin-bottom: 1rem; border-top: 1px dashed rgba(26, 46, 32, 0.1); border-bottom: 1px dashed rgba(26, 46, 32, 0.1); padding: 0.4rem 0;">
-                        <span
-                            style="font-size: 0.65rem; color: var(--clr-dark-green); text-transform: uppercase; letter-spacing: 1.5px; font-weight: 700;">Small
-                            Batch • Limited Availability</span>
-                    </div>
-                    <div class="product-card__actions">
-                        <button class="btn-add-cart" onclick="addToCart(this)"><i class="fa-solid fa-bag-shopping"></i>
-                            Add to Cart</button>
-                        <button class="btn-buy-now" onclick="buyNow(this)"><i class="fa-brands fa-whatsapp"></i> Buy
-                            Now</button>
-                        <button class="btn-share" onclick="shareProduct(this)" title="Share Product"><i
-                                class="fa-solid fa-share-nodes"></i></button>
+                    <div class="prem-card__info">
+                        <p class="prem-card__type">Handcrafted · Cold-Processed</p>
+                        <a href="product-soapnut.html" class="prem-card__name">Soap Nut Power</a>
+                        <p class="prem-card__desc">Natural reetha cleanser for silky, healthy skin.</p>
+                        <div class="prem-card__chips">
+                            <span class="prem-chip">Reetha Extracts</span>
+                            <span class="prem-chip">Shikakai</span>
+                            <span class="prem-chip">Coconut Oil</span>
+                        </div>
+                        <p class="prem-card__aroma"><i class="fa-solid fa-spa"></i> Mild natural scent</p>
+                        <div class="prem-card__price-row">
+                            <span class="prem-card__price" data-price="100">₹100</span>
+                            <div class="prem-card__rating">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star-half-stroke"></i>
+                                <span>4.5 <small>(112)</small></span>
+                            </div>
+                        </div>
+                        <div class="prem-card__actions">
+                            <button class="prem-btn-cart" onclick="addToCart(this)"><i
+                                    class="fa-solid fa-bag-shopping"></i> Add to Cart</button>
+                            <button class="prem-btn-wa" onclick="buyNow(this)"><i class="fa-brands fa-whatsapp"></i>
+                                Buy</button>
+                            <button class="prem-btn-share" onclick="shareProduct(this)" title="Share"><i
+                                    class="fa-solid fa-share-nodes"></i></button>
+                        </div>
+                        <div class="prem-card__scarcity"><i class="fa-solid fa-fire-flame-curved"></i> Small Batch ·
+                            Limited Availability</div>
                     </div>
                 </div>
-            </div>
-            <!-- Product 10 -->
-            <div class="product-card product-card--highlight" data-name="Relaxing Bath Salts" data-price="199">
-                <div class="product-card__image" style="background-color: #F0F4F8;">
-                    <span class="product-card__new-ribbon">✦ NEW</span>
-                    <span class="product-card__badge product-card__badge--purple">Calming</span>
-                    <a href="product-bath-salts.html"><img src="assets/relaxing_bath_salts.png"
-                            alt="Bloom Cure Relaxing Bath Salts"></a>
-                </div>
-                <div class="product-card__info">
-                    <div class="product-card__details">
-                        <a href="product-bath-salts.html"
-                            style="text-decoration:none; color:inherit; transition: color 0.3s ease;"
-                            onmouseover="this.style.color='var(--clr-sage)'" onmouseout="this.style.color='inherit'">
-                            <h3 style="margin-bottom: 0.2rem;">Relaxing Bath Salts</h3>
+
+                <!-- Card 4: Seegekai -->
+                <div class="prem-card" data-name="Seegekai" data-price="149">
+                    <div class="prem-card__img-wrap">
+                        <span class="prem-card__badge prem-badge--green">Herbal</span>
+                        <span class="prem-card__new-tag">✦ New</span>
+                        <a href="product-seegekai.html">
+                            <img src="assets/product_shikakai.png" alt="Seegekai Soap">
                         </a>
-                        <p
-                            style="font-size: 0.65rem; text-transform: uppercase; letter-spacing: 1px; color: var(--clr-gold); margin-bottom: 0.5rem; font-weight: 700;">
-                            Premium Botanical Bath Soak</p>
-                        <p class="product-card__desc"
-                            style="font-weight: 500; color: var(--clr-text); margin-bottom: 0.5rem; font-size: 0.85rem; line-height: 1.4;">
-                            Muscle Recovery, Stress Relief & Better Sleep</p>
-                        <p style="font-size: 0.8rem; color: var(--clr-text-light); margin-bottom: 0.4rem;">Epsom Salt •
-                            Pink Salt • Essential Oils</p>
-                        <p style="font-size: 0.75rem; color: var(--clr-sage); font-style: italic; margin-bottom: 1rem;">
-                            <i class="fa-solid fa-spa" style="margin-right:4px;"></i>Calming lavender scent
-                        </p>
-                    </div>
-                    <div class="product-card__price-row" style="align-items: flex-end; margin-bottom: 0.8rem;">
-                        <div>
-                            <span class="product-card__price price" data-price="199">₹199</span>
-                        </div>
-                        <div class="product-card__rating">
-                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                                class="fa-solid fa-star"></i>
-                            <span>5.0 <span
-                                    style="font-size: 0.65rem; color: var(--clr-text-light); font-weight: normal;">(203
-                                    reviews)</span></span>
+                        <div class="prem-card__overlay">
+                            <button class="prem-card__quick-btn" onclick="addToCart(this)"><i
+                                    class="fa-solid fa-bag-shopping"></i> &nbsp;Quick Add</button>
                         </div>
                     </div>
-                    <div
-                        style="text-align: center; margin-bottom: 1rem; border-top: 1px dashed rgba(26, 46, 32, 0.1); border-bottom: 1px dashed rgba(26, 46, 32, 0.1); padding: 0.4rem 0;">
-                        <span
-                            style="font-size: 0.65rem; color: var(--clr-dark-green); text-transform: uppercase; letter-spacing: 1.5px; font-weight: 700;">Small
-                            Batch • Limited Availability</span>
-                    </div>
-                    <div class="product-card__actions">
-                        <button class="btn-add-cart" onclick="addToCart(this)"><i class="fa-solid fa-bag-shopping"></i>
-                            Add to Cart</button>
-                        <button class="btn-buy-now" onclick="buyNow(this)"><i class="fa-brands fa-whatsapp"></i> Buy
-                            Now</button>
-                        <button class="btn-share" onclick="shareProduct(this)" title="Share Product"><i
-                                class="fa-solid fa-share-nodes"></i></button>
+                    <div class="prem-card__info">
+                        <p class="prem-card__type">Handcrafted · Cold-Processed</p>
+                        <a href="product-seegekai.html" class="prem-card__name">Seegekai</a>
+                        <p class="prem-card__desc">Shikakai-infused deep cleansing and shine.</p>
+                        <div class="prem-card__chips">
+                            <span class="prem-chip">Shikakai</span>
+                            <span class="prem-chip">Amla Herbs</span>
+                            <span class="prem-chip">Hair Extracts</span>
+                        </div>
+                        <p class="prem-card__aroma"><i class="fa-solid fa-spa"></i> Traditional earthy scent</p>
+                        <div class="prem-card__price-row">
+                            <span class="prem-card__price" data-price="149">₹149</span>
+                            <div class="prem-card__rating">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-regular fa-star"></i>
+                                <span>4.0 <small>(84)</small></span>
+                            </div>
+                        </div>
+                        <div class="prem-card__actions">
+                            <button class="prem-btn-cart" onclick="addToCart(this)"><i
+                                    class="fa-solid fa-bag-shopping"></i> Add to Cart</button>
+                            <button class="prem-btn-wa" onclick="buyNow(this)"><i class="fa-brands fa-whatsapp"></i>
+                                Buy</button>
+                            <button class="prem-btn-share" onclick="shareProduct(this)" title="Share"><i
+                                    class="fa-solid fa-share-nodes"></i></button>
+                        </div>
+                        <div class="prem-card__scarcity"><i class="fa-solid fa-fire-flame-curved"></i> Small Batch ·
+                            Limited Availability</div>
                     </div>
                 </div>
+
+                <!-- Card 5: Besan -->
+                <div class="prem-card" data-name="Besan" data-price="109">
+                    <div class="prem-card__img-wrap">
+                        <span class="prem-card__badge prem-badge--gold">Glow</span>
+                        <span class="prem-card__new-tag">✦ New</span>
+                        <a href="product-besan.html">
+                            <img src="assets/product_besan.png" alt="Besan Soap">
+                        </a>
+                        <div class="prem-card__overlay">
+                            <button class="prem-card__quick-btn" onclick="addToCart(this)"><i
+                                    class="fa-solid fa-bag-shopping"></i> &nbsp;Quick Add</button>
+                        </div>
+                    </div>
+                    <div class="prem-card__info">
+                        <p class="prem-card__type">Handcrafted · Cold-Processed</p>
+                        <a href="product-besan.html" class="prem-card__name">Besan</a>
+                        <p class="prem-card__desc">Traditional gram flour for glowing, beautiful skin.</p>
+                        <div class="prem-card__chips">
+                            <span class="prem-chip">Gram Flour</span>
+                            <span class="prem-chip">Turmeric</span>
+                            <span class="prem-chip">Raw Milk</span>
+                        </div>
+                        <p class="prem-card__aroma"><i class="fa-solid fa-spa"></i> Warm wholesome aroma</p>
+                        <div class="prem-card__price-row">
+                            <span class="prem-card__price" data-price="109">₹109</span>
+                            <div class="prem-card__rating">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i>
+                                <span>5.0 <small>(154)</small></span>
+                            </div>
+                        </div>
+                        <div class="prem-card__actions">
+                            <button class="prem-btn-cart" onclick="addToCart(this)"><i
+                                    class="fa-solid fa-bag-shopping"></i> Add to Cart</button>
+                            <button class="prem-btn-wa" onclick="buyNow(this)"><i class="fa-brands fa-whatsapp"></i>
+                                Buy</button>
+                            <button class="prem-btn-share" onclick="shareProduct(this)" title="Share"><i
+                                    class="fa-solid fa-share-nodes"></i></button>
+                        </div>
+                        <div class="prem-card__scarcity"><i class="fa-solid fa-fire-flame-curved"></i> Small Batch ·
+                            Limited Availability</div>
+                    </div>
+                </div>
+
+                <!-- Card 6: Relaxing Bath Salts -->
+                <div class="prem-card" data-name="Relaxing Bath Salts" data-price="199">
+                    <div class="prem-card__img-wrap">
+                        <span class="prem-card__badge prem-badge--purple">Calming</span>
+                        <span class="prem-card__new-tag">✦ New</span>
+                        <a href="product-bath-salts.html">
+                            <img src="assets/relaxing_bath_salts.png" alt="Bloom Cure Relaxing Bath Salts">
+                        </a>
+                        <div class="prem-card__overlay">
+                            <button class="prem-card__quick-btn" onclick="addToCart(this)"><i
+                                    class="fa-solid fa-bag-shopping"></i> &nbsp;Quick Add</button>
+                        </div>
+                    </div>
+                    <div class="prem-card__info">
+                        <p class="prem-card__type">Premium · Botanical Bath Soak</p>
+                        <a href="product-bath-salts.html" class="prem-card__name">Relaxing Bath Salts</a>
+                        <p class="prem-card__desc">Muscle recovery, stress relief &amp; better sleep.</p>
+                        <div class="prem-card__chips">
+                            <span class="prem-chip">Epsom Salt</span>
+                            <span class="prem-chip">Pink Salt</span>
+                            <span class="prem-chip">Essential Oils</span>
+                        </div>
+                        <p class="prem-card__aroma"><i class="fa-solid fa-spa"></i> Calming lavender scent</p>
+                        <div class="prem-card__price-row">
+                            <span class="prem-card__price" data-price="199">₹199</span>
+                            <div class="prem-card__rating">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i>
+                                <span>5.0 <small>(203)</small></span>
+                            </div>
+                        </div>
+                        <div class="prem-card__actions">
+                            <button class="prem-btn-cart" onclick="addToCart(this)"><i
+                                    class="fa-solid fa-bag-shopping"></i> Add to Cart</button>
+                            <button class="prem-btn-wa" onclick="buyNow(this)"><i class="fa-brands fa-whatsapp"></i>
+                                Buy</button>
+                            <button class="prem-btn-share" onclick="shareProduct(this)" title="Share"><i
+                                    class="fa-solid fa-share-nodes"></i></button>
+                        </div>
+                        <div class="prem-card__scarcity"><i class="fa-solid fa-fire-flame-curved"></i> Small Batch ·
+                            Limited Availability</div>
+                    </div>
+                </div>
+
+            </div><!-- /.prem-grid -->
+
+            <div class="prem-cta-wrap">
+                <a href="shop.html" class="prem-view-all">Explore Full Collection <i
+                        class="fa-solid fa-arrow-right"></i></a>
             </div>
-        </div>
-        <!-- View All CTA -->
-        <div style="text-align: center; margin-top: 3.5rem;">
-            <a href="shop.html" class="btn-premium" style="padding: 1rem 3rem;">View All Products <i
-                    class="fa-solid fa-arrow-right" style="margin-left: 8px; font-size: 0.75rem;"></i></a>
         </div>
     </section>
 
+    <!-- INGREDIENTS SECTION placeholder marker -->
+
     <!-- INGREDIENTS SECTION -->
     <section id="ingredients" class="ing2-section">
+
         <style>
             /* ══ BASE ══ */
             .ing2-section {
                 position: relative;
                 overflow: hidden;
-                padding: 8rem 0;
-                background: linear-gradient(160deg, #0d1f12 0%, #132217 45%, #0a1a0e 100%);
+                padding: 9rem 0 10rem;
+                background: linear-gradient(150deg, #080f0a 0%, #0e1c12 40%, #111e14 70%, #080f0a 100%);
             }
 
-            /* subtle noise texture */
-            .ing2-section::after {
+            /* floating ambient orbs */
+            .ing2-orb {
+                position: absolute;
+                border-radius: 50%;
+                filter: blur(100px);
+                pointer-events: none;
+                z-index: 0;
+                animation: ing2-orb-drift 12s ease-in-out infinite alternate;
+            }
+
+            .ing2-orb--1 {
+                width: 500px;
+                height: 500px;
+                top: -120px;
+                left: -100px;
+                background: radial-gradient(circle, rgba(197, 160, 40, .13) 0%, transparent 70%);
+                animation-duration: 14s;
+            }
+
+            .ing2-orb--2 {
+                width: 400px;
+                height: 400px;
+                bottom: -80px;
+                right: -80px;
+                background: radial-gradient(circle, rgba(92, 184, 104, .09) 0%, transparent 70%);
+                animation-duration: 18s;
+                animation-delay: -6s;
+            }
+
+            .ing2-orb--3 {
+                width: 300px;
+                height: 300px;
+                top: 40%;
+                left: 55%;
+                background: radial-gradient(circle, rgba(197, 160, 40, .07) 0%, transparent 70%);
+                animation-duration: 10s;
+                animation-delay: -3s;
+            }
+
+            @keyframes ing2-orb-drift {
+                from {
+                    transform: translate(0, 0) scale(1);
+                }
+
+                to {
+                    transform: translate(30px, 20px) scale(1.08);
+                }
+            }
+
+            /* noise grain */
+            .ing2-section::before {
                 content: '';
                 position: absolute;
                 inset: 0;
                 z-index: 0;
                 pointer-events: none;
-                opacity: .03;
-                background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
+                opacity: .025;
+                background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
                 background-size: 180px;
-                mix-blend-mode: overlay;
             }
 
             #ing2-canvas {
@@ -4859,61 +5595,61 @@
             .ing2-wrap {
                 position: relative;
                 z-index: 2;
-                max-width: 1200px;
+                max-width: 1240px;
                 margin: 0 auto;
-                padding: 0 2rem;
+                padding: 0 2.5rem;
             }
 
-            /* gold shimmer rule */
+            /* ══ GOLD RULE ══ */
             .ing2-rule {
                 display: block;
-                width: 48px;
+                width: 60px;
                 height: 1px;
-                margin: .9rem auto 1.6rem;
-                background: linear-gradient(90deg, transparent, #c5a028, transparent);
+                margin: 1rem auto 1.8rem;
+                background: linear-gradient(90deg, transparent, #c5a028 40%, #f5d978 50%, #c5a028 60%, transparent);
                 position: relative;
             }
 
             .ing2-rule::before {
                 content: '';
                 position: absolute;
-                inset: -1px -20px;
+                inset: -2px -28px;
                 background: inherit;
-                filter: blur(4px);
-                opacity: .6;
+                filter: blur(6px);
+                opacity: .5;
             }
 
             /* ══ HEADER ══ */
             .ing2-head {
                 text-align: center;
-                margin-bottom: 4rem;
+                margin-bottom: 4.5rem;
             }
 
             .ing2-eyebrow {
                 display: inline-flex;
                 align-items: center;
-                gap: .55rem;
-                font-size: .58rem;
+                gap: .6rem;
+                font-size: .62rem;
                 font-weight: 800;
-                letter-spacing: 4px;
+                letter-spacing: 4.5px;
                 text-transform: uppercase;
                 color: #c5a028;
                 border: 1px solid rgba(197, 160, 40, .3);
-                background: linear-gradient(135deg, rgba(197, 160, 40, .1), rgba(197, 160, 40, .04));
-                padding: .38rem 1.2rem;
+                background: linear-gradient(135deg, rgba(197, 160, 40, .12), rgba(197, 160, 40, .04));
+                padding: .45rem 1.4rem;
                 border-radius: 50px;
-                margin-bottom: .9rem;
-                box-shadow: 0 0 20px rgba(197, 160, 40, .08), inset 0 0 12px rgba(197, 160, 40, .04);
+                margin-bottom: 1.2rem;
+                box-shadow: 0 0 28px rgba(197, 160, 40, .1), inset 0 0 16px rgba(197, 160, 40, .05);
             }
 
             .ing2-title {
                 font-family: var(--ff-heading, 'Cormorant Garamond', serif);
-                font-size: clamp(2.6rem, 5.5vw, 4.2rem);
+                font-size: clamp(3rem, 6vw, 5rem);
                 color: #f9f7f2;
                 font-weight: 600;
-                line-height: 1.05;
-                margin-bottom: .5rem;
-                letter-spacing: -.5px;
+                line-height: 1.02;
+                margin-bottom: .4rem;
+                letter-spacing: -1px;
             }
 
             .ing2-title em {
@@ -4922,9 +5658,9 @@
             }
 
             .ing2-sub {
-                font-size: .92rem;
+                font-size: 1rem;
                 color: rgba(249, 247, 242, .45);
-                max-width: 500px;
+                max-width: 520px;
                 margin: 0 auto;
                 line-height: 1.9;
                 font-weight: 300;
@@ -4933,48 +5669,46 @@
             /* ══ PILL TABS ══ */
             .ing2-tabs {
                 display: flex;
-                gap: .55rem;
+                gap: .6rem;
                 justify-content: center;
                 flex-wrap: wrap;
-                margin-bottom: 3.5rem;
+                margin-bottom: 4rem;
             }
 
             .ing2-tab {
                 display: inline-flex;
                 align-items: center;
-                gap: .45rem;
-                padding: .42rem 1.1rem;
+                gap: .5rem;
+                padding: .5rem 1.25rem;
                 border-radius: 50px;
                 border: 1px solid rgba(255, 255, 255, .09);
-                background: rgba(255, 255, 255, .03);
+                background: rgba(255, 255, 255, .04);
                 color: rgba(249, 247, 242, .45);
-                font-size: .6rem;
+                font-size: .65rem;
                 font-weight: 700;
                 letter-spacing: 2px;
                 text-transform: uppercase;
                 cursor: pointer;
                 transition: all .3s cubic-bezier(.25, 1, .5, 1);
                 backdrop-filter: blur(12px);
-                -webkit-backdrop-filter: blur(12px);
             }
 
             .ing2-tab:hover {
-                border-color: rgba(255, 255, 255, .2);
+                border-color: rgba(255, 255, 255, .22);
                 color: #f9f7f2;
-                background: rgba(255, 255, 255, .07);
-                transform: translateY(-1px);
+                background: rgba(255, 255, 255, .08);
+                transform: translateY(-2px);
             }
 
             .ing2-tab.active {
-                color: #050d07;
+                color: #06100a;
                 border-color: transparent;
                 font-weight: 800;
-                letter-spacing: 1.8px;
             }
 
             .ing2-tab__dot {
-                width: 7px;
-                height: 7px;
+                width: 8px;
+                height: 8px;
                 border-radius: 50%;
                 flex-shrink: 0;
             }
@@ -4982,41 +5716,40 @@
             /* ══ EXPLORER GRID ══ */
             .ing2-explorer {
                 display: grid;
-                grid-template-columns: 1fr 460px;
+                grid-template-columns: 1fr 500px;
                 gap: 3rem;
                 align-items: start;
             }
 
-            /* ══ LEFT: CARD GRID ══ */
+            /* ══ LEFT: INGREDIENT CARDS ══ */
             .ing2-grid {
                 display: grid;
                 grid-template-columns: repeat(3, 1fr);
-                gap: 1.1rem;
+                gap: 1.2rem;
             }
 
             .ing2-card {
                 position: relative;
-                border-radius: 24px;
-                padding: 1.8rem 1rem 1.5rem;
+                border-radius: 28px;
+                padding: 2.2rem 1.2rem 1.8rem;
                 cursor: pointer;
-                border: 1px solid rgba(255, 255, 255, .07);
-                background: rgba(255, 255, 255, .025);
-                backdrop-filter: blur(14px);
-                -webkit-backdrop-filter: blur(14px);
-                transition: transform .35s cubic-bezier(.25, 1, .5, 1), border-color .35s, box-shadow .35s;
+                border: 1px solid rgba(255, 255, 255, .08);
+                background: rgba(255, 255, 255, .03);
+                backdrop-filter: blur(16px);
+                transition: transform .38s cubic-bezier(.25, 1, .5, 1), border-color .35s, box-shadow .35s;
                 overflow: hidden;
                 text-align: center;
             }
 
-            /* top shimmer stripe */
+            /* shimmer top edge */
             .ing2-card::after {
                 content: '';
                 position: absolute;
                 top: 0;
-                left: 15%;
-                right: 15%;
+                left: 12%;
+                right: 12%;
                 height: 1px;
-                background: linear-gradient(90deg, transparent, rgba(255, 255, 255, .15), transparent);
+                background: linear-gradient(90deg, transparent, rgba(255, 255, 255, .2), transparent);
                 opacity: 0;
                 transition: opacity .35s;
             }
@@ -5027,35 +5760,36 @@
             }
 
             .ing2-card:hover {
-                transform: translateY(-7px) scale(1.03);
+                transform: translateY(-8px) scale(1.03);
             }
 
             .ing2-card.active {
-                transform: translateY(-10px) scale(1.06);
+                transform: translateY(-12px) scale(1.07);
             }
 
             /* number badge */
             .ing2-card__num {
                 position: absolute;
-                top: .7rem;
-                right: .7rem;
-                font-size: .48rem;
+                top: .85rem;
+                right: .9rem;
+                font-size: .55rem;
                 font-weight: 800;
-                letter-spacing: 1.5px;
-                color: rgba(249, 247, 242, .2);
+                letter-spacing: 2px;
+                color: rgba(249, 247, 242, .18);
                 line-height: 1;
             }
 
             .ing2-card.active .ing2-card__num {
-                color: rgba(249, 247, 242, .55);
+                color: rgba(249, 247, 242, .5);
             }
 
+            /* sonar rings */
             .ing2-card__sonar {
                 position: absolute;
                 inset: -20px;
                 border-radius: 50%;
                 border: 1px solid transparent;
-                animation: ing2-sonar 2.6s ease-out infinite;
+                animation: ing2-sonar 2.8s ease-out infinite;
                 opacity: 0;
                 pointer-events: none;
             }
@@ -5065,47 +5799,46 @@
             }
 
             .ing2-card__sonar--2 {
-                animation-delay: .9s;
+                animation-delay: 1s;
             }
 
             @keyframes ing2-sonar {
                 0% {
-                    transform: scale(.55);
-                    opacity: .55
+                    transform: scale(.5);
+                    opacity: .6
                 }
 
                 100% {
-                    transform: scale(1.6);
+                    transform: scale(1.7);
                     opacity: 0
                 }
             }
 
+            /* ingredient image */
             .ing2-card__img {
-                width: 60px;
-                height: 60px;
+                width: 80px;
+                height: 80px;
                 object-fit: cover;
                 border-radius: 50%;
-                margin-bottom: .85rem;
+                margin: 0 auto .9rem;
                 display: block;
-                margin-left: auto;
-                margin-right: auto;
-                transition: transform .35s cubic-bezier(.25, 1, .5, 1), border-color .35s;
-                filter: drop-shadow(0 4px 12px rgba(0, 0, 0, .4));
-                border: 2px solid rgba(255, 255, 255, 0.05);
+                border: 2px solid rgba(255, 255, 255, .07);
+                filter: drop-shadow(0 6px 18px rgba(0, 0, 0, .5));
+                transition: transform .38s cubic-bezier(.25, 1, .5, 1), border-color .35s;
             }
 
             .ing2-card:hover .ing2-card__img,
             .ing2-card.active .ing2-card__img {
-                transform: scale(1.12) translateY(-2px);
-                border-color: rgba(255, 255, 255, 0.25);
+                transform: scale(1.15) translateY(-3px);
+                border-color: rgba(255, 255, 255, .3);
             }
 
             .ing2-card__name {
-                font-size: .56rem;
+                font-size: .62rem;
                 font-weight: 800;
                 letter-spacing: 2.5px;
                 text-transform: uppercase;
-                color: rgba(249, 247, 242, .55);
+                color: rgba(249, 247, 242, .5);
                 line-height: 1.3;
             }
 
@@ -5116,15 +5849,14 @@
             /* ══ RIGHT: DETAIL PANEL ══ */
             .ing2-panel {
                 position: relative;
-                border-radius: 32px;
+                border-radius: 36px;
                 border: 1px solid rgba(255, 255, 255, .1);
-                background: linear-gradient(145deg, rgba(255, 255, 255, .06) 0%, rgba(255, 255, 255, .02) 100%);
-                backdrop-filter: blur(32px);
-                -webkit-backdrop-filter: blur(32px);
-                padding: 2.8rem 2.4rem;
+                background: linear-gradient(145deg, rgba(255, 255, 255, .07) 0%, rgba(255, 255, 255, .02) 100%);
+                backdrop-filter: blur(40px);
+                padding: 3rem 2.8rem;
                 overflow: hidden;
-                min-height: 500px;
-                box-shadow: 0 32px 80px rgba(0, 0, 0, .5), inset 0 1px 0 rgba(255, 255, 255, .08);
+                min-height: 540px;
+                box-shadow: 0 40px 90px rgba(0, 0, 0, .55), inset 0 1px 0 rgba(255, 255, 255, .09);
             }
 
             /* top gold bar */
@@ -5136,40 +5868,40 @@
                 right: 0;
                 height: 2px;
                 background: linear-gradient(90deg, transparent 0%, #c5a028 40%, #f5d978 50%, #c5a028 60%, transparent 100%);
-                opacity: .9;
+                opacity: .95;
             }
 
-            /* inner glow corners */
+            /* inner corner highlight */
             .ing2-panel::after {
                 content: '';
                 position: absolute;
                 inset: 1px;
-                border-radius: 32px;
+                border-radius: 36px;
                 pointer-events: none;
-                background: linear-gradient(145deg, rgba(255, 255, 255, .04) 0%, transparent 50%);
+                background: linear-gradient(145deg, rgba(255, 255, 255, .05) 0%, transparent 45%);
             }
 
             .ing2-panel__glow {
                 position: absolute;
-                top: -100px;
-                right: -100px;
-                width: 300px;
-                height: 300px;
+                top: -120px;
+                right: -120px;
+                width: 340px;
+                height: 340px;
                 border-radius: 50%;
-                filter: blur(90px);
-                opacity: .28;
+                filter: blur(100px);
+                opacity: .3;
                 pointer-events: none;
                 transition: background .8s cubic-bezier(.4, 0, .2, 1);
             }
 
             .ing2-panel__glow2 {
                 position: absolute;
-                bottom: -80px;
-                left: -60px;
-                width: 220px;
-                height: 220px;
+                bottom: -90px;
+                left: -70px;
+                width: 240px;
+                height: 240px;
                 border-radius: 50%;
-                filter: blur(80px);
+                filter: blur(85px);
                 opacity: .15;
                 pointer-events: none;
                 transition: background .8s cubic-bezier(.4, 0, .2, 1);
@@ -5178,63 +5910,63 @@
             .ing2-panel__tag {
                 display: inline-flex;
                 align-items: center;
-                gap: .4rem;
-                font-size: .56rem;
+                gap: .45rem;
+                font-size: .6rem;
                 font-weight: 800;
                 letter-spacing: 2.5px;
                 text-transform: uppercase;
-                padding: .3rem .9rem;
+                padding: .35rem 1rem;
                 border-radius: 50px;
                 border: 1px solid transparent;
-                margin-bottom: 1rem;
+                margin-bottom: 1.1rem;
                 transition: all .45s ease;
-                box-shadow: 0 0 14px rgba(0, 0, 0, .2);
+                box-shadow: 0 0 16px rgba(0, 0, 0, .2);
             }
 
             .ing2-panel__name {
                 font-family: var(--ff-heading, 'Cormorant Garamond', serif);
-                font-size: clamp(2rem, 3.5vw, 2.8rem);
+                font-size: clamp(2.2rem, 3.8vw, 3.2rem);
                 font-weight: 600;
                 color: #f9f7f2;
-                line-height: 1.05;
-                margin-bottom: .25rem;
+                line-height: 1.02;
+                margin-bottom: .3rem;
                 letter-spacing: -.5px;
             }
 
             .ing2-panel__origin {
-                font-size: .62rem;
+                font-size: .65rem;
                 color: rgba(249, 247, 242, .38);
                 letter-spacing: 2.5px;
                 text-transform: uppercase;
-                margin-bottom: 1.3rem;
+                margin-bottom: 1.4rem;
                 display: flex;
                 align-items: center;
-                gap: .4rem;
+                gap: .45rem;
             }
 
             .ing2-panel__divider {
                 height: 1px;
-                background: linear-gradient(90deg, rgba(197, 160, 40, .25), transparent);
-                margin-bottom: 1.3rem;
+                background: linear-gradient(90deg, rgba(197, 160, 40, .3), transparent);
+                margin-bottom: 1.4rem;
             }
 
             .ing2-panel__desc {
-                font-size: .86rem;
-                color: rgba(249, 247, 242, .62);
-                line-height: 1.9;
-                margin-bottom: 1.8rem;
-                border-left: 2px solid rgba(197, 160, 40, .35);
-                padding-left: 1rem;
+                font-size: .9rem;
+                color: rgba(249, 247, 242, .65);
+                line-height: 1.95;
+                margin-bottom: 2rem;
+                border-left: 2px solid rgba(197, 160, 40, .4);
+                padding-left: 1.1rem;
                 font-weight: 300;
             }
 
-            /* stat row */
+            /* stats row */
             .ing2-stats {
                 display: flex;
                 gap: 1.2rem;
-                margin-bottom: 1.8rem;
-                padding: .9rem 1rem;
-                border-radius: 14px;
+                margin-bottom: 2rem;
+                padding: 1rem 1.2rem;
+                border-radius: 16px;
                 background: rgba(255, 255, 255, .04);
                 border: 1px solid rgba(255, 255, 255, .07);
             }
@@ -5246,15 +5978,15 @@
 
             .ing2-stat__val {
                 font-family: var(--ff-heading, 'Cormorant Garamond', serif);
-                font-size: 1.6rem;
+                font-size: 1.8rem;
                 font-weight: 600;
                 color: #f9f7f2;
                 line-height: 1;
-                margin-bottom: .2rem;
+                margin-bottom: .25rem;
             }
 
             .ing2-stat__lbl {
-                font-size: .52rem;
+                font-size: .54rem;
                 letter-spacing: 2px;
                 text-transform: uppercase;
                 color: rgba(249, 247, 242, .38);
@@ -5269,49 +6001,49 @@
 
             /* bars */
             .ing2-bar-row {
-                margin-bottom: .8rem;
+                margin-bottom: .9rem;
             }
 
             .ing2-bar-lbl {
                 display: flex;
                 justify-content: space-between;
-                font-size: .6rem;
+                font-size: .62rem;
                 font-weight: 700;
                 letter-spacing: 1px;
                 color: rgba(249, 247, 242, .5);
-                margin-bottom: .35rem;
+                margin-bottom: .4rem;
             }
 
             .ing2-bar-track {
-                height: 5px;
+                height: 6px;
                 border-radius: 10px;
-                background: rgba(255, 255, 255, .06);
+                background: rgba(255, 255, 255, .07);
                 overflow: hidden;
-                box-shadow: inset 0 1px 3px rgba(0, 0, 0, .3);
+                box-shadow: inset 0 1px 4px rgba(0, 0, 0, .35);
             }
 
             .ing2-bar-fill {
                 height: 100%;
                 border-radius: 10px;
                 width: 0%;
-                transition: width .9s cubic-bezier(.25, 1, .5, 1);
-                box-shadow: 0 0 8px rgba(255, 255, 255, .15);
+                transition: width 1s cubic-bezier(.25, 1, .5, 1);
+                box-shadow: 0 0 10px rgba(255, 255, 255, .15);
             }
 
-            /* compounds */
+            /* compound tags */
             .ing2-compounds {
                 display: flex;
                 flex-wrap: wrap;
-                gap: .5rem;
-                margin-top: 1.3rem;
+                gap: .55rem;
+                margin-top: 1.5rem;
             }
 
             .ing2-ctag {
-                font-size: .52rem;
+                font-size: .54rem;
                 font-weight: 700;
                 letter-spacing: 1.5px;
                 text-transform: uppercase;
-                padding: .25rem .7rem;
+                padding: .3rem .8rem;
                 border-radius: 20px;
                 background: rgba(255, 255, 255, .05);
                 border: 1px solid rgba(255, 255, 255, .09);
@@ -5320,14 +6052,14 @@
             }
 
             .ing2-ctag:hover {
-                background: rgba(255, 255, 255, .1);
+                background: rgba(255, 255, 255, .11);
                 color: #f9f7f2;
             }
 
             /* ══ FADE IN ══ */
             .ing2-fade {
                 opacity: 0;
-                transform: translateY(30px);
+                transform: translateY(32px);
                 transition: opacity .75s ease, transform .75s ease;
             }
 
@@ -5337,7 +6069,7 @@
             }
 
             /* ══ RESPONSIVE ══ */
-            @media(max-width:1040px) {
+            @media(max-width:1080px) {
                 .ing2-explorer {
                     grid-template-columns: 1fr;
                 }
@@ -5347,18 +6079,14 @@
                 }
 
                 .ing2-grid {
-                    max-width: 480px;
+                    max-width: 500px;
                     margin: 0 auto;
                 }
             }
 
-            @media(max-width:540px) {
+            @media(max-width:560px) {
                 .ing2-grid {
                     grid-template-columns: repeat(2, 1fr);
-                }
-
-                .ing2-card__emoji {
-                    font-size: 2.2rem;
                 }
 
                 .ing2-stats {
@@ -5372,6 +6100,13 @@
             }
         </style>
 
+
+
+        <!-- Ambient floating orbs -->
+        <div class="ing2-orb ing2-orb--1"></div>
+        <div class="ing2-orb ing2-orb--2"></div>
+        <div class="ing2-orb ing2-orb--3"></div>
+
         <canvas id="ing2-canvas"></canvas>
         <div class="ing2-aurora" id="ing2Aurora"></div>
 
@@ -5379,7 +6114,7 @@
             <!-- Header -->
             <div class="ing2-head ing2-fade">
                 <div class="ing2-eyebrow">
-                    <svg width="10" height="10" viewBox="0 0 10 10">
+                    <svg width="12" height="12" viewBox="0 0 10 10">
                         <circle cx="5" cy="5" r="4" fill="none" stroke="#c5a028" stroke-width="1.5" />
                         <circle cx="5" cy="5" r="1.5" fill="#c5a028" />
                     </svg>
@@ -5388,7 +6123,7 @@
                 <h2 class="ing2-title">Nature's <em>Finest</em> Arsenal</h2>
                 <span class="ing2-rule"></span>
                 <p class="ing2-sub">Each ingredient ethically sourced, cold-pressed &amp; scientifically validated —
-                    explore the power within.</p>
+                    explore the transformative power within.</p>
             </div>
 
             <!-- Pill tabs -->
@@ -6120,32 +6855,31 @@
             </div>
 
             <div class="feedback-form-container">
-                <form id="feedbackForm" onsubmit="submitFeedback(event)" class="premium-form"
-                    action="https://api.web3forms.com/submit" method="POST">
-                    <!-- Web3Forms Access Key -->
-                    <input type="hidden" name="access_key" value="3968ade5-1b45-45e8-ac7d-3ce09bcc4fa7">
+                <iframe name="hidden_iframe" id="hidden_iframe" style="display:none;" onload="if(this.submitted) { document.getElementById('feedbackForm').style.display='none'; document.getElementById('feedbackSuccess').style.display='block'; window.scrollTo({top: document.getElementById('feedbackSuccess').offsetTop - 100, behavior: 'smooth'}); }"></iframe>
+                <form id="feedbackForm" class="premium-form"
+                    action="https://docs.google.com/forms/d/e/1FAIpQLSfDnJ3na6cV69TFePHyx7I5yfGVzxB3BuQSj-6MTHZsMt2zoA/formResponse" method="POST" target="hidden_iframe" onsubmit="document.getElementById('hidden_iframe').submitted=true;">
 
                     <div class="form-row">
                         <div class="form-group">
                             <label for="fbName">Your Name</label>
-                            <input type="text" id="fbName" name="name" required placeholder="Hey Cutie add Your Name">
+                            <input type="text" id="fbName" name="entry.1180276672" required placeholder="Hey Cutie add Your Name">
                         </div>
                         <div class="form-group">
                             <label for="fbEmail">Your Email</label>
-                            <input type="email" id="fbEmail" name="email" required placeholder="yourname@example.com">
+                            <input type="email" id="fbEmail" name="entry.1049862112" required placeholder="yourname@example.com">
                         </div>
                     </div>
 
                     <div class="form-row">
                         <div class="form-group">
                             <label for="fbProduct">Product Used</label>
-                            <select id="fbProduct" name="product" required>
+                            <select id="fbProduct" name="entry.1939864965" required>
                                 <option value="" disabled selected>Select a product</option>
                                 <option value="Red Sandalwood Herbal Bar">Red Sandalwood Herbal Bar</option>
+                                <option value="Multani Mitti Soap">Multani Mitti Soap</option>
+                                <option value="Seegekai Powder">Seegekai Powder</option>
+                                <option value="Handmade Sandalwood Soap">Handmade Sandalwood Soap</option>
                                 <option value="Red Wine Soap">Red Wine Soap</option>
-                                <option value="Seegekai">Seegekai</option>
-                                <option value="Besan">Besan</option>
-                                <option value="Soap Nut Power">Soap Nut Power</option>
                                 <option value="Neem Purify">Neem Purify</option>
                                 <option value="Other">Other</option>
                             </select>
@@ -6165,7 +6899,7 @@
 
                     <div class="form-group">
                         <label for="fbMessage">Your Feedback</label>
-                        <textarea id="fbMessage" name="message" rows="5" required
+                        <textarea id="fbMessage" name="entry.594182546" rows="5" required
                             placeholder="Tell us how your skin feels..."></textarea>
                     </div>
 
@@ -6173,12 +6907,13 @@
                         style="width: 100%; justify-content: center; margin-top: 1rem; background: var(--clr-dark-green); color: var(--clr-gold); border: 1px solid var(--clr-gold);">
                         Submit Feedback <i class="fa-solid fa-paper-plane" style="margin-left:8px;"></i>
                     </button>
-
-                    <div id="feedbackSuccess" class="feedback-success-msg" style="display: none;">
-                        <i class="fa-solid fa-heart" style="color: red; margin-right: 5px;"></i> Thank you! Your
-                        feedback has been gracefully received.
-                    </div>
                 </form>
+
+                <div id="feedbackSuccess" class="feedback-success-msg" style="display: none; text-align: center; padding: 3rem; background: rgba(255,255,255,0.8); border-radius: 20px; border: 1px solid rgba(197,160,40,0.2); box-shadow: 0 10px 30px rgba(0,0,0,0.05); margin-top: 1rem;">
+                    <i class="fa-solid fa-heart" style="color: var(--clr-gold); font-size: 3rem; margin-bottom: 1rem;"></i> 
+                    <h3 style="color: var(--clr-dark-green); margin-bottom: 0.5rem; font-family: var(--ff-heading);">Thank You!</h3>
+                    <p style="color: var(--clr-text-light);">Your feedback has been gracefully received.</p>
+                </div>
             </div>
         </div>
     </section>
@@ -6379,14 +7114,15 @@
                         <h4 class="footer-heading">Newsletter</h4>
                         <p class="footer-newsletter__desc">Join our botanical circle for exclusive tips on natural
                             skincare and early access to new arrivals.</p>
-                        <form class="footer-newsletter__form" action="https://api.web3forms.com/submit" method="POST"
-                            onsubmit="submitNewsletter(event)">
-                            <input type="hidden" name="access_key" value="3968ade5-1b45-45e8-ac7d-3ce09bcc4fa7">
-                            <input type="hidden" name="subject" value="New Newsletter Subscription">
-                            <input type="email" name="email" placeholder="Email Address"
+                        <iframe name="hidden_iframe_newsletter" id="hidden_iframe_newsletter" style="display:none;" onload="if(this.submitted) { document.getElementById('newsletterForm').style.display='none'; document.getElementById('newsletterSuccess').style.display='block'; }"></iframe>
+                        <form id="newsletterForm" class="footer-newsletter__form" action="https://docs.google.com/forms/d/e/1FAIpQLSe_siDOGA8rJ2QV8Se99sH4PDVRKT777I5b4KAwIJEbxclwYw/formResponse" method="POST" target="hidden_iframe_newsletter" onsubmit="document.getElementById('hidden_iframe_newsletter').submitted=true;">
+                            <input type="email" name="entry.620120334" placeholder="Email Address"
                                 class="footer-newsletter__input" required>
                             <button type="submit" class="footer-newsletter__btn">Join</button>
                         </form>
+                        <div id="newsletterSuccess" style="display:none; color: var(--clr-gold); font-size: 0.95rem; margin-top: 0.5rem; background: rgba(197,160,40,0.1); padding: 0.8rem; border-radius: 8px; border: 1px solid rgba(197,160,40,0.2);">
+                            <i class="fa-solid fa-seedling"></i> Welcome to the Inner Circle!
+                        </div>
                         <div class="footer-certs">
                             <span class="footer-cert-tag"><i class="fa-solid fa-leaf"></i> VEGAN</span>
                             <span class="footer-cert-tag"><i class="fa-solid fa-paw"></i> CRUELTY FREE</span>
@@ -6563,7 +7299,7 @@
         });
 
         // ═══════════════════════════════════════════════════════
-        //  ANTI-GRAVITY HERO · ADVANCED ENGINE
+        //· ADVANCED ENGINE
         // ═══════════════════════════════════════════════════════
 
         // ── Slide State ──────────────────────────────────────────
@@ -6918,67 +7654,67 @@
 
         const PRODUCT_PITCHES = {
             'Red Sandalwood Herbal Bar': {
-                hook:  "🌹 Nature's most coveted skin secret — now in your hands.",
+                hook: "🌹 Nature's most coveted skin secret — now in your hands.",
                 pitch: "Red Sandalwood has been treasured in Ayurveda for centuries for its ability to refine pores, even skin tone, and deliver a luminous glow. Bloom Cure's *Red Sandalwood Herbal Bar* is handcrafted in small batches with authentic red sandalwood extract — no fillers, no shortcuts.",
-                cta:   "Your skin deserves this ritual. 🌿",
+                cta: "Your skin deserves this ritual. 🌿",
             },
             'Red Wine Soap': {
-                hook:  "🍷 The secret behind flawless, ageless skin.",
+                hook: "🍷 The secret behind flawless, ageless skin.",
                 pitch: "Packed with natural resveratrol and antioxidants from real red wine extract, this bar fights free radicals and restores radiance from the very first use. Bloom Cure's *Red Wine Soap* is a luxurious, anti-ageing ritual that turns your daily cleanse into a spa moment.",
-                cta:   "Glow like you've earned it. ✨",
+                cta: "Glow like you've earned it. ✨",
             },
             'Soap Nut Power': {
-                hook:  "🌰 The ancient cleanser rediscovered by modern skin.",
+                hook: "🌰 The ancient cleanser rediscovered by modern skin.",
                 pitch: "Reetha (Soap Nut) has been India's natural lather secret for generations. Rich in saponins, this bar gently cleanses without stripping your skin's natural moisture barrier — perfect for sensitive skin and everyday use.",
-                cta:   "Go back to roots. Your skin will thank you. 🌱",
+                cta: "Go back to roots. Your skin will thank you. 🌱",
             },
             'Seegekai': {
-                hook:  "✨ Traditional Ayurvedic cleansing, perfected.",
+                hook: "✨ Traditional Ayurvedic cleansing, perfected.",
                 pitch: "Shikakai has been the cornerstone of South Indian hair and skin care for centuries. Bloom Cure's *Seegekai Bar* combines authentic shikakai with nourishing botanicals to deeply cleanse while leaving skin silky and hair shining.",
-                cta:   "Tradition you can feel. 🌿",
+                cta: "Tradition you can feel. 🌿",
             },
             'Bamboo Toothbrush': {
-                hook:  "🌏 One small switch. One big difference.",
+                hook: "🌏 One small switch. One big difference.",
                 pitch: "Every year, billions of plastic toothbrushes end up in oceans. Bloom Cure's *Bamboo Toothbrush* features charcoal-infused soft bristles for a superior clean — and a 100% biodegradable handle that leaves zero trace on the planet.",
-                cta:   "Make the switch. The earth is watching. 🌎",
+                cta: "Make the switch. The earth is watching. 🌎",
             },
             'Relaxing Bath Salts': {
-                hook:  "🛁 Melt away the week. Reclaim your calm.",
+                hook: "🛁 Melt away the week. Reclaim your calm.",
                 pitch: "A luxurious blend of Epsom Salt and Himalayan Pink Salt soothes sore muscles, draws out toxins, and whisks your mind into calm. Bloom Cure's *Relaxing Bath Salts* turn any bathroom into a private wellness retreat.",
-                cta:   "You've earned this moment. 🌸",
+                cta: "You've earned this moment. 🌸",
             },
             'Neem Purify': {
-                hook:  "🌿 Nature's most powerful antibacterial — in your daily cleanse.",
+                hook: "🌿 Nature's most powerful antibacterial — in your daily cleanse.",
                 pitch: "Neem has been called the 'village pharmacy' of India for good reason. Bloom Cure's *Neem Purify Bar* harnesses concentrated neem extract to fight acne, unclog pores, and prevent breakouts — without harsh chemicals.",
-                cta:   "Clearer skin. Naturally. ✅",
+                cta: "Clearer skin. Naturally. ✅",
             },
             'Exfoliating Coffee Soap': {
-                hook:  "☕ Wake up your skin — literally.",
+                hook: "☕ Wake up your skin — literally.",
                 pitch: "Roasted coffee granules exfoliate dead cells while caffeine tightens and energises your skin. Bloom Cure's *Coffee Soap* reduces cellulite appearance, brightens dull skin, and leaves you with the most alive feeling you've had all week.",
-                cta:   "Your skin's morning ritual. ☀️",
+                cta: "Your skin's morning ritual. ☀️",
             },
             'Activated Charcoal Soap': {
-                hook:  "🖤 Deep pore detox. The urban skin saviour.",
+                hook: "🖤 Deep pore detox. The urban skin saviour.",
                 pitch: "Pollution, dirt, environmental toxins — activated charcoal pulls it all out like a magnet. Bloom Cure's *Charcoal Soap* is the deep-cleansing powerhouse your skin needs after every long day in the city.",
-                cta:   "Detox daily. Glow always. ✨",
+                cta: "Detox daily. Glow always. ✨",
             },
             'Multani Mitti Soap': {
-                hook:  "🏺 Fuller's Earth — the ancient secret to clear, matte skin.",
+                hook: "🏺 Fuller's Earth — the ancient secret to clear, matte skin.",
                 pitch: "Multani Mitti is the original oil-control miracle. This bar absorbs excess sebum, shrinks pores, and calms acne-prone skin with zero harshness. Bloom Cure's *Multani Mitti Soap* gives you the benefits of a clay mask — every single day.",
-                cta:   "Matte. Clear. Confident. 💫",
+                cta: "Matte. Clear. Confident. 💫",
             },
             'Hotel Soaps Set': {
-                hook:  "🎁 Give the gift of botanical luxury.",
+                hook: "🎁 Give the gift of botanical luxury.",
                 pitch: "A curated collection of Bloom Cure's finest botanical bars — beautifully presented for gifting. Perfect for celebrations, wellness lovers, and anyone who deserves a little luxury in their daily ritual.",
-                cta:   "The perfect gift for someone special (or yourself). 🌿",
+                cta: "The perfect gift for someone special (or yourself). 🌿",
             },
         };
 
         function buildShareMessage(name, price, url) {
             const p = PRODUCT_PITCHES[name] || {
-                hook:  "🌿 Discover handcrafted botanical luxury.",
+                hook: "🌿 Discover handcrafted botanical luxury.",
                 pitch: `*${name}* is a handcrafted, all-natural botanical bar from Bloom Cure — made with the finest Ayurvedic ingredients for skin that feels alive and radiant.`,
-                cta:   "Join the botanical ritual. ✨",
+                cta: "Join the botanical ritual. ✨",
             };
             return `${p.hook}\n\n${p.pitch}\n\n💰 *Only ₹${price}* — handcrafted in small batches.\n\n${p.cta}\n\n🛒 Shop now: ${url}\n\n_Bloom Cure · Pure Botanicals, No Compromise_`;
         }
@@ -7046,9 +7782,9 @@
 
         function shareProduct(btn) {
             const card = btn.closest('[data-name]') || btn.closest('.product-card') ||
-                         btn.closest('.spotlight-card') || btn.closest('.shop-card') ||
-                         btn.closest('.ag-card') || btn.closest('.ag-strip-row');
-            const name  = card?.dataset?.name || card?.querySelector('h3')?.textContent?.trim() || 'Bloom Cure Product';
+                btn.closest('.spotlight-card') || btn.closest('.shop-card') ||
+                btn.closest('.ag-card') || btn.closest('.ag-strip-row');
+            const name = card?.dataset?.name || card?.querySelector('h3')?.textContent?.trim() || 'Bloom Cure Product';
             const price = card?.dataset?.price || '0';
             const shopUrl = 'https://bloomcure.bloomcure-co.workers.dev/shop';
             const message = buildShareMessage(name, price, shopUrl);
@@ -7059,14 +7795,14 @@
             setTimeout(() => { btn.innerHTML = orig; btn.style.color = ''; }, 2200);
 
             ensureShareModal();
-            const modal     = document.getElementById('bc-share-modal');
-            const nameEl    = document.getElementById('bc-share-product-name');
-            const preview   = document.getElementById('bc-share-message-preview');
-            const waBtn     = document.getElementById('bc-share-wa');
-            const copyBtn   = document.getElementById('bc-share-copy');
+            const modal = document.getElementById('bc-share-modal');
+            const nameEl = document.getElementById('bc-share-product-name');
+            const preview = document.getElementById('bc-share-message-preview');
+            const waBtn = document.getElementById('bc-share-wa');
+            const copyBtn = document.getElementById('bc-share-copy');
             const nativeBtn = document.getElementById('bc-share-native');
 
-            if (nameEl)  nameEl.textContent  = name;
+            if (nameEl) nameEl.textContent = name;
             if (preview) preview.textContent = message;
 
             if (waBtn) waBtn.onclick = () => {
@@ -7083,7 +7819,7 @@
             if (nativeBtn) {
                 if (navigator.share && window.isSecureContext) {
                     nativeBtn.style.display = '';
-                    nativeBtn.onclick = () => navigator.share({ title: `${name} — Bloom Cure`, text: message, url: shopUrl }).catch(() => {});
+                    nativeBtn.onclick = () => navigator.share({ title: `${name} — Bloom Cure`, text: message, url: shopUrl }).catch(() => { });
                 } else {
                     nativeBtn.style.display = 'none';
                 }
